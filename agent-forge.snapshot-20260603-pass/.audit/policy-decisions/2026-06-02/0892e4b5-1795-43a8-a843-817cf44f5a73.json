@@ -1,0 +1,25 @@
+{
+  "recordType": "PolicyDecisionRecord",
+  "schemaVersion": "1.0.0",
+  "recordId": "0892e4b5-1795-43a8-a843-817cf44f5a73",
+  "createdAt": "2026-06-02T14:08:43.120Z",
+  "runId": "run-test",
+  "correlationId": "corr-test",
+  "stage": "GENERATION",
+  "fromState": "GENERATION_RUNNING",
+  "event": "STAGE_FAILED",
+  "contextHash": "8ef6137c107cd0fcce969aac6d71d8ef7ee8cc7cb82dcb13b770eb96be9a3154",
+  "inputSnapshotRef": "audit://snapshot/test",
+  "policyDecision": {
+    "decision": "BLOCK_TRANSITION",
+    "policyId": "transition-policy",
+    "policyVersion": "1.0.0",
+    "policyHash": "301a61f7e31eb518772376326fdd2b0849ba8bb6a45217b4989ba6dc4ae260eb",
+    "matchedRuleId": null,
+    "reason": "Default effect applied.",
+    "predicateResults": [],
+    "evaluatorVersion": "1.1.0",
+    "predicateRegistryVersion": "1.0.0"
+  },
+  "recordHash": "7cd1ef8d04308027d2ddc1a575a5a70ce14f6c5c7875a7a18c3d874bf2a4122b"
+}

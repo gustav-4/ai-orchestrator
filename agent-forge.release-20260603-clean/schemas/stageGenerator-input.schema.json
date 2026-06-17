@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "project_scope": { "type": "string" },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "description": { "type": "string" },
+          "depends_on": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "type": { "type": "string" },
+          "validation_required": { "type": "boolean" }
+        },
+        "required": ["id", "description", "depends_on", "type", "validation_required"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["project_scope", "tasks"],
+  "additionalProperties": false
+}

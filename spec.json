@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "phase": "specification",
+    "hash": "0c5c425e9f433f3f002dd1ddddf684d4f331f026b3eae918ed4f8243cd6d0e35",
+    "previousHash": null,
+    "timestamp": "2026-06-02T12:21:39.451Z"
+  },
+  "payload": {
+    "scope": "Einfache Todo-App mit Login und Aufgabenliste.",
+    "functional_requirements": [
+      "Die Anwendung soll eine Login-Funktion bereitstellen.",
+      "Die Anwendung soll eine Aufgabenliste bereitstellen bzw. anzeigen."
+    ],
+    "non_functional_requirements": [
+      "Die Anwendung soll einfach gehalten sein."
+    ],
+    "constraints": [],
+    "explicit_unknowns": [
+      "Welche Login-Methode verwendet werden soll, ist nicht spezifiziert.",
+      "Ob Benutzerregistrierung, Logout oder Passwort-Zurücksetzen benötigt werden, ist nicht spezifiziert.",
+      "Welche Aktionen für Aufgaben unterstützt werden sollen, z. B. erstellen, bearbeiten, löschen, als erledigt markieren oder filtern, ist nicht spezifiziert.",
+      "Ob Aufgaben benutzerspezifisch gespeichert werden sollen, ist nicht spezifiziert.",
+      "Ob Daten persistent gespeichert werden sollen und welches Speichermedium genutzt werden soll, ist nicht spezifiziert.",
+      "Zielplattform, Benutzeroberfläche, Programmiersprache, Frameworks und Deployment-Umgebung sind nicht spezifiziert."
+    ],
+    "assumptions_detected": []
+  }
+}

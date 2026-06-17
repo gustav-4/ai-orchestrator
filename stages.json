@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "phase": "stages",
+    "hash": "2cc46b7a9a9cfd82ee1ccf528dfc2e9931a6ba7eb95d6d8f2c147dcb7de193c5",
+    "previousHash": "13b15efb28c0b650998e9884c49f5e9b5bb12d1bda0147d911a1ace89dc9c53f",
+    "timestamp": "2026-06-02T12:21:50.607Z"
+  },
+  "payload": {
+    "project_scope": "Einfache Todo-App mit Login und Aufgabenliste.",
+    "stages": [
+      {
+        "stage_id": "S1",
+        "related_task": "T1",
+        "atomic_steps": [
+          "Definiere den sichtbaren Login-Bereich der Anwendung.",
+          "Füge ein Eingabefeld für eine Benutzerkennung hinzu.",
+          "Füge ein Eingabefeld für ein Login-Geheimnis hinzu.",
+          "Füge eine Login-Aktion hinzu, die durch den Benutzer ausgelöst werden kann.",
+          "Implementiere eine Prüfung, ob die erforderlichen Login-Eingaben vorhanden sind.",
+          "Implementiere einen angemeldeten Zustand nach erfolgreicher Login-Prüfung.",
+          "Implementiere eine sichtbare Rückmeldung bei fehlgeschlagener oder unvollständiger Login-Prüfung."
+        ],
+        "validation_plan": [
+          "Prüfen, dass der Login-Bereich angezeigt wird.",
+          "Prüfen, dass eine Benutzerkennung eingegeben werden kann.",
+          "Prüfen, dass ein Login-Geheimnis eingegeben werden kann.",
+          "Prüfen, dass die Login-Aktion auslösbar ist.",
+          "Prüfen, dass ein Login ohne erforderliche Eingaben nicht erfolgreich ist.",
+          "Prüfen, dass nach erfolgreicher Login-Prüfung ein angemeldeter Zustand erreicht wird.",
+          "Prüfen, dass bei fehlgeschlagener oder unvollständiger Login-Prüfung eine sichtbare Rückmeldung erscheint."
+        ]
+      },
+      {
+        "stage_id": "S2",
+        "related_task": "T2",
+        "atomic_steps": [
+          "Definiere den sichtbaren Bereich für die Aufgabenliste.",
+          "Lege eine interne Datenstruktur für Aufgaben an.",
+          "Füge mindestens eine Aufgabe in die Aufgaben-Datenstruktur ein, damit die Liste angezeigt werden kann.",
+          "Implementiere die Darstellung der Aufgaben aus der Aufgaben-Datenstruktur.",
+          "Implementiere eine Darstellung für den Fall, dass keine Aufgaben vorhanden sind."
+        ],
+        "validation_plan": [
+          "Prüfen, dass der Bereich für die Aufgabenliste sichtbar ist.",
+          "Prüfen, dass Aufgaben intern abgelegt werden können.",
+          "Prüfen, dass eine vorhandene Aufgabe in der Aufgabenliste angezeigt wird.",
+          "Prüfen, dass mehrere vorhandene Aufgaben in der Aufgabenliste angezeigt werden können.",
+          "Prüfen, dass bei leerer Aufgabenliste eine passende leere Darstellung angezeigt wird."
+        ]
+      },
+      {
+        "stage_id": "S3",
+        "related_task": "T3",
+        "atomic_steps": [
+          "Entferne alle nicht für Login oder Aufgabenliste erforderlichen sichtbaren Elemente.",
+          "Verwende einfache und verständliche Beschriftungen für Login und Aufgabenliste.",
+          "Halte den Ablauf auf die minimal notwendigen Aktionen für Login und Anzeigen der Aufgabenliste beschränkt.",
+          "Stelle sicher, dass keine zusätzlichen Funktionen außerhalb von Login und Aufgabenanzeige vorhanden sind."
+        ],
+        "validation_plan": [
+          "Prüfen, dass nur Elemente für Login und Aufgabenliste sichtbar sind.",
+          "Prüfen, dass Beschriftungen klar und verständlich sind.",
+          "Prüfen, dass der Benutzer keine unnötigen Zwischenschritte ausführen muss.",
+          "Prüfen, dass keine zusätzlichen Funktionen außerhalb des beschriebenen Umfangs vorhanden sind."
+        ]
+      }
+    ]
+  }
+}

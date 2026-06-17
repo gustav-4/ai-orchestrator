@@ -1,0 +1,15 @@
+{
+  "name": "agent-forge",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic multi-layer agent compiler",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node stage-runner.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^6.39.1"
+  }
+}

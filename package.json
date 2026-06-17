@@ -1,0 +1,17 @@
+{
+  "name": "ai-orchestrator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic AI Orchestrator",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^4.104.0"
+  },
+  "keywords": []
+}

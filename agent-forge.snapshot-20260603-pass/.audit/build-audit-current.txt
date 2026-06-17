@@ -1,0 +1,437 @@
+AGENT-COMPILER BUILD AUDIT  
+ROOT: E:\ai-orchestrator\agent-compiler  
+  
+===== NODE VERSION =====  
+v20.11.1
+  
+===== NPM VERSION =====  
+10.2.4
+  
+===== GIT STATUS =====  
+fatal: not a git repository (or any of the parent directories): .git
+  
+===== PACKAGE.JSON =====  
+{
+  "name": "agent-compiler",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic multi-layer agent compiler",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node stage-runner.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^6.39.1"
+  }
+}
+  
+===== MANIFEST =====  
+export const PROJECT_ROOT_DIRS = [
+  "agents",
+  "schemas",
+  "prompts",
+  "lib",
+  "tests",
+  "orchestrator",
+  "policy",
+  ".audit"
+];
+
+export const PROJECT_FILES = [
+  "package.json",
+  "index.js",
+  "compile-runner.js",
+  "execution-engine.js",
+  "stage-runner.js",
+  "stage-registry.js",
+  "orchestrator.js",
+
+  "lib/validate.js",
+  "lib/manifest.js",
+  "lib/loadSchema.js",
+  "lib/projectRoot.js",
+  "lib/webSearch.js",
+  "lib/researchEngine.js",
+  "lib/cursorSupervisor.js",
+  "lib/execution-state.js",
+
+  "agents/specificationAgent.js",
+  "agents/taskGraphAgent.js",
+  "agents/stageGeneratorAgent.js",
+
+  "schemas/specification-input.schema.json",
+  "schemas/specification-output.schema.json",
+  "schemas/taskGraph-input.schema.json",
+  "schemas/taskGraph-output.schema.json",
+  "schemas/stageGenerator-input.schema.json",
+  "schemas/stageGenerator-output.schema.json",
+
+  "prompts/specificationPrompt.js",
+  "prompts/taskGraphPrompt.js",
+  "prompts/stageGeneratorPrompt.js",
+
+  "orchestrator/states.js",
+  "orchestrator/events.js",
+  "orchestrator/transition-resolver.js",
+  "orchestrator/decision-record.js",
+  "orchestrator/execution-controller.js",
+  "orchestrator/replay-engine.js",
+  "orchestrator/run-snapshot.js",
+
+  "policy/policies/transition-policy.v1.json",
+  "policy/schemas/policy-decision.schema.json",
+  "policy/schemas/policy-decision-record.schema.json",
+  "policy/engine/policy-hasher.js",
+  "policy/engine/policy-loader.js",
+  "policy/engine/policy-evaluator.js",
+  "policy/engine/predicate-registry.js",
+  "policy/engine/decision-record-hasher.js",
+  "policy/engine/decision-record-writer.js",
+  "policy/engine/decision-record-builder.js",
+
+  "tests/stages/s01-project-structure.js",
+  "tests/stages/s02-node-entry.js",
+  "tests/stages/s03-agents.js",
+  "tests/stages/s04-schema-validation.js",
+  "tests/stages/s05-prompt-templates.js",
+  "tests/stages/s06-stage-runner.js",
+  "tests/stages/s07-binary-output.js",
+  "tests/stages/s08-package-json.js",
+  "tests/stages/s09-dependencies.js",
+  "tests/stages/s10-file-completeness.js",
+  "tests/stages/s11-spec-conformance.js",
+  "tests/stages/s12-output-format.js",
+  "tests/stages/s13-atomic-steps.js",
+  "tests/stages/s14-cursor-supervisor.js",
+  "tests/stages/s15-decision-record-hash-stability.js",
+  "tests/stages/s16-transition-resolver-regression.js"
+];
+
+export const AGENT_FILES = [
+  "specificationAgent.js",
+  "taskGraphAgent.js",
+  "stageGeneratorAgent.js"
+];  
+===== FILE TREE =====  
+E:\ai-orchestrator\agent-compiler\compile-runner.js
+E:\ai-orchestrator\agent-compiler\execution-engine.js
+E:\ai-orchestrator\agent-compiler\index.js
+E:\ai-orchestrator\agent-compiler\orchestrator.js
+E:\ai-orchestrator\agent-compiler\package-lock.json
+E:\ai-orchestrator\agent-compiler\package.json
+E:\ai-orchestrator\agent-compiler\patch-replay.cjs
+E:\ai-orchestrator\agent-compiler\stage-registry.js
+E:\ai-orchestrator\agent-compiler\stage-runner.js
+E:\ai-orchestrator\agent-compiler\.audit\build-audit-current.txt
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\01589c08-1938-41f0-9647-ac4cdb252f39.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\020d3dfb-d2b5-42de-908b-fa5ee633607a.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\03af054a-15c0-4199-9d31-e00627b73cb0.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\0444e3e5-9f83-463b-84c1-8563ae60637c.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\04ae93ef-9649-4dfd-ac27-bc8c0114194b.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\0892e4b5-1795-43a8-a843-817cf44f5a73.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\0947f277-8908-402f-94c4-aa4e6971e554.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\0ea5741c-d854-4fad-8650-3588869183e9.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\0f87a823-9b7e-4090-bda6-26f9420be2a1.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\118fdc05-f34e-485d-8df9-b9eb7ea98a41.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\1192ad07-394d-4631-af21-91fb168ccc41.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\13a3db7f-8812-43f5-a97b-7a266a10e474.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\18d07067-17ed-49a3-b7d0-759171941eff.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\1a144ddb-cd79-4ab3-8bc5-210b2be716ba.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\1d5f9cb9-ae5f-4535-bb07-a1824d8c28d8.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\1fa981fb-1a8d-4ab2-bf4f-cf6fee7e8665.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\1fe260c2-8d16-4189-85cf-30549ef30e54.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\227e91d1-18e3-4ecb-852d-5e812a89cffa.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\22adf0a3-f558-4aca-a9df-c54f0937105b.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\262f1a26-2635-43c3-8d2e-e5ea5386801e.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\2a21ea02-972a-4387-943c-dec4db2e3d23.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\2aa40e9d-19ca-418f-baf3-3c0c63eb6dab.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\2db8ebb2-4749-440c-9bcd-1af0f2b85cfc.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\2de7f333-97b8-41f8-9868-eebd7e234a7b.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\2ff34ca4-9496-4f9b-b6d4-685df9678024.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\34f1e1d0-4af6-442c-9029-2225448a90df.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\357d0662-808e-4fe2-95b0-6819afb27c9f.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\3a8d25d7-c619-4856-a1b8-b6bbd73c46e3.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\3c641e84-d8d3-4100-89c8-e0ea83ea8cbd.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\3e9282c0-f8f6-4c97-94a5-2c0b6ec63143.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\417c9953-0588-49b4-9b9e-add48f915271.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\41ccea10-4dd4-4618-9ed2-9ce0e0cdd00f.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\42278b27-6525-4a0d-9275-038e92d3a472.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\48cae051-ecc2-460f-a58b-d3f54ce7c154.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\4dba0d00-fb3a-4846-9461-fbe4f752eebc.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\533b71f3-2527-4a43-930f-e38631f787d5.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\537fd2cf-75fb-4957-9819-9c840a6f8815.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\5536623c-a90e-4b44-8c6f-6622f7e2a7f6.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\5affdafb-05e8-4272-bdb4-fbec576cd93a.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\5be8af34-7448-49e1-bc36-8012460cc50d.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\5ecc7588-dd14-41f2-85ee-095c38087a97.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\5fd549eb-2c4e-465e-b941-3d7722564842.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\61d193f7-bb97-498d-bf83-9aea16c2dd8f.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\62e83820-67cb-4a47-93ca-bb66ec328245.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\63336468-7c27-4dac-a876-8195e48263a9.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\63f21d59-2d16-4573-a989-819d8896389b.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\66c38daa-7f09-42f1-906c-f297a0b0141b.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\66de78a1-f7e3-4d5d-8a8f-082518951840.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\66ef56bc-c755-4fd1-bdf8-848250db32a0.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\6af47604-e4b2-4a0e-95e0-e75317e1c851.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\6f909537-d321-4876-8f46-c9c8221424af.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\70ce6942-af11-44b6-b3ca-24abbc857e95.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\7268d687-a9ee-46f3-9a5f-aa03a64daaf5.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\73a64f3f-526a-4db7-b2ef-392d629f0bd6.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\73f64a9a-015c-4ebf-91c5-8b08cc163bcd.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\74641fa6-32fc-4411-b297-78631d89e581.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\7e13918a-358e-4657-aecc-1f27157a2acf.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\7e22dd42-829d-422d-8ce2-ad8c9ae47488.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\7f123d37-cd65-4cc9-a241-ee7f2e0bd8fe.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\81864af9-7c46-4599-9c74-abf1fbf373eb.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\84557c17-5805-47c2-9fe4-04fb82d2c395.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\85420769-3f1f-483e-b7c4-81b8702ec7b1.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\85ba9717-4db1-4f8e-97b9-b7cc21a3badd.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\8817e222-e281-4cdf-833e-14851977d7f4.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\895856cb-0c44-48ae-b1d4-b4fc4d7f4542.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\8a0a2d74-6673-4912-965b-0f95566549c3.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\8bb7dc75-8a6e-4828-a6c4-9ba5571da01e.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\8c725bd9-223f-4f66-ab28-769e19be167e.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\8f80add2-2f73-4ca9-85c5-d63df4d8dc5f.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\91a54376-64ce-41c5-8c2d-8ed82d571722.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\979600e8-de6d-4e1d-8217-4c2f317e926a.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\987bb04e-e622-4638-8d1d-23b39643ef33.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\98eb3f04-a897-4f78-b04c-7cdeebd20747.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\9c318dc6-7996-41bf-8ecf-550383acaca6.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\9e94c426-dd22-46cf-a033-87ba911a5474.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\9fe66b14-04a2-44f5-8bed-100cd82c0501.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\a1753550-34f8-4419-a71e-47fee008c10b.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\a369a788-34d6-47f9-8827-79726cbb5573.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\a3d726db-4710-4987-a44a-445f0e5b931b.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\b0d9bff5-73ab-4ace-a07d-09f30c1e58d7.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\b40175e0-a4aa-40ca-81e6-020834cf289e.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\b6d59b48-0c7b-44f9-a6bf-2f610ded9ff6.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\bedff492-187f-4d71-973c-ecf8bbc69152.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\c0ea10c3-94b8-4223-93af-2e687caf92f8.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\c7d22863-48c9-4cdb-87f3-fc578ebcbc63.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\c87f9e40-f42c-42c9-8ac8-7c8bb38d7818.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\ca7b94ae-268f-47ee-8f68-e39086f486f0.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\cae41429-7dbb-42d6-abca-a90cfdc29c6e.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\cbad8510-d851-4f89-91d4-b567da0f135b.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\cc3c7ffe-270e-4520-8d3e-a1ac62dedb1d.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\cebec122-d91b-43a0-8ef8-bfe3e4b8fe0e.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\d0d90200-0234-4140-b7e1-9ac97862d628.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\d1de3078-b4dc-41a9-b85d-191bc8fe2131.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\d295b8b4-5612-4f2b-8ff0-8b72ccf91ee7.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\d3a6c81c-9805-46c3-bf35-fc0d6eb6dbfa.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\d722726d-9c00-4262-93f4-790cacad85a8.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\d74d534b-62e7-4f6a-8933-9ce3003ecb31.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\d78dc2d5-ad58-4702-affb-b003dc6b3af8.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\d8e63c61-72e6-4e98-b034-7d401b3bf261.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\da367ece-7857-46c5-911b-0aae903bba72.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\dd4cb6b1-ce6d-476e-a399-ae8180aac6aa.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\df335727-59bf-4a7b-aba2-7d6780c4f690.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\e73ac610-d16a-497c-baee-18ddb5ff5dd5.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\e8b911e6-2b93-4e3b-8c51-4b24dc9c1aa4.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\eb6b2dfd-3c7e-4467-b8d2-a3c68571c338.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\ef46a653-0ee7-4221-b32f-b0b481767876.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\f11aa5bb-42b5-4520-8c72-1aefd3f77b2a.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\fa347803-47b5-4eb3-8226-7e05180ef0de.json
+E:\ai-orchestrator\agent-compiler\.audit\decision-records\fb214c9c-8d2d-422b-b05c-468022c00fbd.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\execution-state.manual-replay-test-2.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\execution-state.manual-replay-test-3.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\execution-state.manual-replay-test.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\execution-state.manual-test-1780396623958.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\execution-state.manual-test-1780396696080.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\execution-state.manual-test-1780396779849.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\execution-state.manual-test-1780396846977.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\run-snapshot.manual-replay-test-2.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\run-snapshot.manual-replay-test-3.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\run-snapshot.manual-replay-test.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\run-snapshot.manual-test-1780396696080.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\run-snapshot.manual-test-1780396779849.json
+E:\ai-orchestrator\agent-compiler\.audit\execution\run-snapshot.manual-test-1780396846977.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\01589c08-1938-41f0-9647-ac4cdb252f39.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\020d3dfb-d2b5-42de-908b-fa5ee633607a.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\0444e3e5-9f83-463b-84c1-8563ae60637c.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\04ae93ef-9649-4dfd-ac27-bc8c0114194b.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\0892e4b5-1795-43a8-a843-817cf44f5a73.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\0947f277-8908-402f-94c4-aa4e6971e554.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\0ea5741c-d854-4fad-8650-3588869183e9.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\0f87a823-9b7e-4090-bda6-26f9420be2a1.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\118fdc05-f34e-485d-8df9-b9eb7ea98a41.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\13a3db7f-8812-43f5-a97b-7a266a10e474.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\18d07067-17ed-49a3-b7d0-759171941eff.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\1d5f9cb9-ae5f-4535-bb07-a1824d8c28d8.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\1fa981fb-1a8d-4ab2-bf4f-cf6fee7e8665.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\1fe260c2-8d16-4189-85cf-30549ef30e54.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\227e91d1-18e3-4ecb-852d-5e812a89cffa.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\22adf0a3-f558-4aca-a9df-c54f0937105b.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\262f1a26-2635-43c3-8d2e-e5ea5386801e.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\2a21ea02-972a-4387-943c-dec4db2e3d23.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\2aa40e9d-19ca-418f-baf3-3c0c63eb6dab.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\2db8ebb2-4749-440c-9bcd-1af0f2b85cfc.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\2de7f333-97b8-41f8-9868-eebd7e234a7b.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\34f1e1d0-4af6-442c-9029-2225448a90df.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\357d0662-808e-4fe2-95b0-6819afb27c9f.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\3a8d25d7-c619-4856-a1b8-b6bbd73c46e3.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\3c641e84-d8d3-4100-89c8-e0ea83ea8cbd.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\417c9953-0588-49b4-9b9e-add48f915271.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\41ccea10-4dd4-4618-9ed2-9ce0e0cdd00f.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\42278b27-6525-4a0d-9275-038e92d3a472.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\4424864f-2f94-47a2-9d54-a44236238c11.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\48cae051-ecc2-460f-a58b-d3f54ce7c154.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\4dba0d00-fb3a-4846-9461-fbe4f752eebc.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\533b71f3-2527-4a43-930f-e38631f787d5.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\537fd2cf-75fb-4957-9819-9c840a6f8815.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\5536623c-a90e-4b44-8c6f-6622f7e2a7f6.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\5affdafb-05e8-4272-bdb4-fbec576cd93a.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\5be8af34-7448-49e1-bc36-8012460cc50d.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\5ecc7588-dd14-41f2-85ee-095c38087a97.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\5fd549eb-2c4e-465e-b941-3d7722564842.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\61d193f7-bb97-498d-bf83-9aea16c2dd8f.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\62e83820-67cb-4a47-93ca-bb66ec328245.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\63336468-7c27-4dac-a876-8195e48263a9.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\63f21d59-2d16-4573-a989-819d8896389b.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\66c38daa-7f09-42f1-906c-f297a0b0141b.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\66de78a1-f7e3-4d5d-8a8f-082518951840.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\66ef56bc-c755-4fd1-bdf8-848250db32a0.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\6af47604-e4b2-4a0e-95e0-e75317e1c851.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\6f909537-d321-4876-8f46-c9c8221424af.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\7268d687-a9ee-46f3-9a5f-aa03a64daaf5.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\73f64a9a-015c-4ebf-91c5-8b08cc163bcd.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\7e13918a-358e-4657-aecc-1f27157a2acf.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\7e22dd42-829d-422d-8ce2-ad8c9ae47488.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\7f123d37-cd65-4cc9-a241-ee7f2e0bd8fe.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\81864af9-7c46-4599-9c74-abf1fbf373eb.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\84557c17-5805-47c2-9fe4-04fb82d2c395.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\85420769-3f1f-483e-b7c4-81b8702ec7b1.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\85ba9717-4db1-4f8e-97b9-b7cc21a3badd.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\8817e222-e281-4cdf-833e-14851977d7f4.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\895856cb-0c44-48ae-b1d4-b4fc4d7f4542.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\89c61a45-5a3a-422d-8366-774aaf8f5719.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\8a0a2d74-6673-4912-965b-0f95566549c3.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\8bb7dc75-8a6e-4828-a6c4-9ba5571da01e.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\8c725bd9-223f-4f66-ab28-769e19be167e.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\8f80add2-2f73-4ca9-85c5-d63df4d8dc5f.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\91a54376-64ce-41c5-8c2d-8ed82d571722.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\979600e8-de6d-4e1d-8217-4c2f317e926a.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\987bb04e-e622-4638-8d1d-23b39643ef33.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\98eb3f04-a897-4f78-b04c-7cdeebd20747.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\9c318dc6-7996-41bf-8ecf-550383acaca6.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\9e94c426-dd22-46cf-a033-87ba911a5474.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\9fe66b14-04a2-44f5-8bed-100cd82c0501.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\a1753550-34f8-4419-a71e-47fee008c10b.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\a199049e-4e5e-4415-8028-cac630328742.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\a369a788-34d6-47f9-8827-79726cbb5573.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\a3d726db-4710-4987-a44a-445f0e5b931b.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\b0d9bff5-73ab-4ace-a07d-09f30c1e58d7.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\b40175e0-a4aa-40ca-81e6-020834cf289e.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\b6d59b48-0c7b-44f9-a6bf-2f610ded9ff6.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\bedff492-187f-4d71-973c-ecf8bbc69152.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\c0ea10c3-94b8-4223-93af-2e687caf92f8.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\c7d22863-48c9-4cdb-87f3-fc578ebcbc63.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\c87f9e40-f42c-42c9-8ac8-7c8bb38d7818.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\ca7b94ae-268f-47ee-8f68-e39086f486f0.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\cae41429-7dbb-42d6-abca-a90cfdc29c6e.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\cbad8510-d851-4f89-91d4-b567da0f135b.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\cc3c7ffe-270e-4520-8d3e-a1ac62dedb1d.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\cebec122-d91b-43a0-8ef8-bfe3e4b8fe0e.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\d0d90200-0234-4140-b7e1-9ac97862d628.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\d1de3078-b4dc-41a9-b85d-191bc8fe2131.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\d295b8b4-5612-4f2b-8ff0-8b72ccf91ee7.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\d3a6c81c-9805-46c3-bf35-fc0d6eb6dbfa.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\d722726d-9c00-4262-93f4-790cacad85a8.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\d74d534b-62e7-4f6a-8933-9ce3003ecb31.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\d8e63c61-72e6-4e98-b034-7d401b3bf261.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\da367ece-7857-46c5-911b-0aae903bba72.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\dd4cb6b1-ce6d-476e-a399-ae8180aac6aa.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\df335727-59bf-4a7b-aba2-7d6780c4f690.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\e73ac610-d16a-497c-baee-18ddb5ff5dd5.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\e8b911e6-2b93-4e3b-8c51-4b24dc9c1aa4.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\eb6b2dfd-3c7e-4467-b8d2-a3c68571c338.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\ef46a653-0ee7-4221-b32f-b0b481767876.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\fa347803-47b5-4eb3-8226-7e05180ef0de.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-02\fb214c9c-8d2d-422b-b05c-468022c00fbd.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\03af054a-15c0-4199-9d31-e00627b73cb0.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\1192ad07-394d-4631-af21-91fb168ccc41.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\1a144ddb-cd79-4ab3-8bc5-210b2be716ba.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\2ff34ca4-9496-4f9b-b6d4-685df9678024.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\3e9282c0-f8f6-4c97-94a5-2c0b6ec63143.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\70ce6942-af11-44b6-b3ca-24abbc857e95.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\73a64f3f-526a-4db7-b2ef-392d629f0bd6.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\74641fa6-32fc-4411-b297-78631d89e581.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\d78dc2d5-ad58-4702-affb-b003dc6b3af8.json
+E:\ai-orchestrator\agent-compiler\.audit\policy-decisions\2026-06-03\f11aa5bb-42b5-4520-8c72-1aefd3f77b2a.json
+E:\ai-orchestrator\agent-compiler\agents\specificationAgent.js
+E:\ai-orchestrator\agent-compiler\agents\stageGeneratorAgent.js
+E:\ai-orchestrator\agent-compiler\agents\taskGraphAgent.js
+E:\ai-orchestrator\agent-compiler\lib\cursorSupervisor.js
+E:\ai-orchestrator\agent-compiler\lib\execution-state.js
+E:\ai-orchestrator\agent-compiler\lib\loadSchema.js
+E:\ai-orchestrator\agent-compiler\lib\manifest.js
+E:\ai-orchestrator\agent-compiler\lib\projectRoot.js
+E:\ai-orchestrator\agent-compiler\lib\researchEngine.js
+E:\ai-orchestrator\agent-compiler\lib\validate.js
+E:\ai-orchestrator\agent-compiler\lib\webSearch.js
+E:\ai-orchestrator\agent-compiler\orchestrator\decision-record.js
+E:\ai-orchestrator\agent-compiler\orchestrator\events.js
+E:\ai-orchestrator\agent-compiler\orchestrator\execution-controller.js
+E:\ai-orchestrator\agent-compiler\orchestrator\replay-engine.js
+E:\ai-orchestrator\agent-compiler\orchestrator\run-snapshot.js
+E:\ai-orchestrator\agent-compiler\orchestrator\states.js
+E:\ai-orchestrator\agent-compiler\orchestrator\transition-resolver.js
+E:\ai-orchestrator\agent-compiler\policy\engine\decision-record-builder.js
+E:\ai-orchestrator\agent-compiler\policy\engine\decision-record-hasher.js
+E:\ai-orchestrator\agent-compiler\policy\engine\decision-record-writer.js
+E:\ai-orchestrator\agent-compiler\policy\engine\policy-evaluator.js
+E:\ai-orchestrator\agent-compiler\policy\engine\policy-hasher.js
+E:\ai-orchestrator\agent-compiler\policy\engine\policy-loader.js
+E:\ai-orchestrator\agent-compiler\policy\engine\predicate-registry.js
+E:\ai-orchestrator\agent-compiler\policy\policies\transition-policy.v1.json
+E:\ai-orchestrator\agent-compiler\policy\schemas\policy-decision-record.schema.json
+E:\ai-orchestrator\agent-compiler\policy\schemas\policy-decision.schema.json
+E:\ai-orchestrator\agent-compiler\prompts\specificationPrompt.js
+E:\ai-orchestrator\agent-compiler\prompts\stageGeneratorPrompt.js
+E:\ai-orchestrator\agent-compiler\prompts\taskGraphPrompt.js
+E:\ai-orchestrator\agent-compiler\schemas\specification-input.schema.json
+E:\ai-orchestrator\agent-compiler\schemas\specification-output.schema.json
+E:\ai-orchestrator\agent-compiler\schemas\stageGenerator-input.schema.json
+E:\ai-orchestrator\agent-compiler\schemas\stageGenerator-output.schema.json
+E:\ai-orchestrator\agent-compiler\schemas\taskGraph-input.schema.json
+E:\ai-orchestrator\agent-compiler\schemas\taskGraph-output.schema.json
+E:\ai-orchestrator\agent-compiler\tests\stages\s01-project-structure.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s02-node-entry.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s03-agents.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s04-schema-validation.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s05-prompt-templates.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s06-stage-runner.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s07-binary-output.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s08-package-json.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s09-dependencies.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s10-file-completeness.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s11-spec-conformance.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s12-output-format.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s13-atomic-steps.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s14-cursor-supervisor.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s15-decision-record-hash-stability.js
+E:\ai-orchestrator\agent-compiler\tests\stages\s16-transition-resolver-regression.js
+  
+===== NPM TEST =====  
+
+> agent-compiler@1.0.0 test
+> node stage-runner.js
+
+S1: PASS
+S2: PASS
+S3: PASS
+S4: PASS
+S5: PASS
+S6: PASS
+S7: PASS
+S8: PASS
+S9: PASS
+S10: PASS
+S11: PASS
+S12: PASS
+S13: PASS
+S14: PASS
+S15: PASS
+S16: PASS
+OVERALL: PASS

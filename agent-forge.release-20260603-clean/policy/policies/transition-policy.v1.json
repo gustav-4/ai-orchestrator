@@ -1,0 +1,24 @@
+{
+  "policyId": "transition-policy",
+  "policyVersion": "1.0.0",
+  "schemaVersion": "1.0.0",
+  "description": "Minimal deterministic transition policy.",
+  "defaultEffect": "BLOCK_TRANSITION",
+  "rules": [
+    {
+      "ruleId": "allow-stage-success",
+      "priority": 100,
+      "when": {
+        "all": [
+          {
+            "field": "event",
+            "op": "eq",
+            "value": "STAGE_SUCCEEDED"
+          }
+        ]
+      },
+      "effect": "ALLOW_TRANSITION",
+      "reason": "Stage succeeded."
+    }
+  ]
+}

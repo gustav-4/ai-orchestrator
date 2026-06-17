@@ -1,0 +1,6 @@
+{
+  "specification": 2000,
+  "taskGraph": 3000,
+  "stages": 6000,
+  "default": 1500
+}

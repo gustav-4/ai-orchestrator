@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PolicyDecisionRecord",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "recordType",
+    "schemaVersion",
+    "recordId",
+    "createdAt",
+    "runId",
+    "correlationId",
+    "stage",
+    "fromState",
+    "event",
+    "contextHash",
+    "inputSnapshotRef",
+    "policyDecision",
+    "recordHash"
+  ],
+  "properties": {
+    "recordType": {
+      "type": "string",
+      "const": "PolicyDecisionRecord"
+    },
+    "schemaVersion": {
+      "type": "string"
+    },
+    "recordId": {
+      "type": "string"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "runId": {
+      "type": "string"
+    },
+    "correlationId": {
+      "type": "string"
+    },
+    "stage": {
+      "type": "string"
+    },
+    "fromState": {
+      "type": "string"
+    },
+    "event": {
+      "type": "string"
+    },
+    "contextHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "inputSnapshotRef": {
+      "type": "string"
+    },
+    "policyDecision": {
+      "$ref": "./policy-decision.schema.json"
+    },
+    "recordHash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  }
+}

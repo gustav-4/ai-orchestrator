@@ -1,0 +1,2188 @@
+﻿{
+    "project":  "agent-forge",
+    "generatedAt":  "2026-06-03",
+    "algorithm":  "SHA256",
+    "fileCount":  436,
+    "files":  [
+                  {
+                      "path":  ".audit/build-audit-current.txt",
+                      "sha256":  "62718c4c87c0e1534f76558bc885cd76034d68485a01188d38e2f471c67ab6d7",
+                      "bytes":  32363
+                  },
+                  {
+                      "path":  ".audit/decision-records/01589c08-1938-41f0-9647-ac4cdb252f39.json",
+                      "sha256":  "a1841a5a927e082a8cf70bccd979d2c776384906891f2db8a51d17d166a4db6c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/020d3dfb-d2b5-42de-908b-fa5ee633607a.json",
+                      "sha256":  "ce1602a6a82c0ecb518ce8d68459cea30be35cbc0f7885f497419326d19068b6",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/03af054a-15c0-4199-9d31-e00627b73cb0.json",
+                      "sha256":  "92814f00149207ad6111562f2b6d4f5085bd1028dbf4d5c96a3a7c54e56032bd",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/0444e3e5-9f83-463b-84c1-8563ae60637c.json",
+                      "sha256":  "08ed82d4acc677ea72dfb22e0095f7a65601a3debcfebce82156ac662a2000cf",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/04ae93ef-9649-4dfd-ac27-bc8c0114194b.json",
+                      "sha256":  "d41b94aa53afc98455018d1fc1c0f072faa0e4ef7ffaab7929dbb8c42f14b4c9",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/0892e4b5-1795-43a8-a843-817cf44f5a73.json",
+                      "sha256":  "42cbadce1f14a1e05296a58a5b58211c73e152a2d427a05c27fd00ba80f803e2",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/08edeb57-e142-46e5-b920-8db167eae494.json",
+                      "sha256":  "60fe892fa8b3090b512aa0e1c1e803721e5ddf654c298f77393f34093679fdd2",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/0947f277-8908-402f-94c4-aa4e6971e554.json",
+                      "sha256":  "3aadcd424f9f097e14ac6137aa53b96024a93cd4b6b161db229f3f2f725e682b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/0958c82b-7129-4099-b45c-95464d577c4c.json",
+                      "sha256":  "619b65627f5d32b2f7d430215df7f29b061cb17162edc58bc633de913ad7cf89",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/0ea5741c-d854-4fad-8650-3588869183e9.json",
+                      "sha256":  "45d1157af9b40d1d4f3795fee502606566b1533ebba8b0a884c43c58ea30e1a5",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/0f87a823-9b7e-4090-bda6-26f9420be2a1.json",
+                      "sha256":  "7c95fc3d0d33bb2d447cf154b6bc6e7506816a7d8780303705dfa947913931e4",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/118fdc05-f34e-485d-8df9-b9eb7ea98a41.json",
+                      "sha256":  "90a64067183a7b84d13cd4aeb5a14df63842eec045f01dbf537d029a812bce98",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/1192ad07-394d-4631-af21-91fb168ccc41.json",
+                      "sha256":  "dace94d411dab3123f49910df260af877a161132fb0fbc0c0ab9216e74f78f3b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/12e67a5f-5036-47b2-891e-be677f607922.json",
+                      "sha256":  "f1438f3614e8f7697a073d058e1ce33e1e6705db499b97191e18debf97a13487",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/13a3db7f-8812-43f5-a97b-7a266a10e474.json",
+                      "sha256":  "ddd295347af75020470ccfb5a0c615ccc1ef4327526ce29fdeae96ff63631b26",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/14ab0396-c6d0-4886-bf70-d583cc5eec78.json",
+                      "sha256":  "db8bfbaeb1d15eedd282d5f6ffe84cd8f18645eade3df71dfa02c10b58c64649",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/18d07067-17ed-49a3-b7d0-759171941eff.json",
+                      "sha256":  "28aab5cd6b9951bd8ea6fabec7132fc6f157bb4869d18929907a9b55097691b9",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/1a144ddb-cd79-4ab3-8bc5-210b2be716ba.json",
+                      "sha256":  "71c158357885de7398f46f66fe71898516b7db7b5b36bac354e8e2199d6b9006",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/1a85628a-ddef-49ef-a349-167092f688e1.json",
+                      "sha256":  "e72210234abcb05ac78683f171ddfd1312b0e7ba4f2ac9b7eff9deea2b9bd235",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/1a992a62-011a-4461-9294-3458158daf6b.json",
+                      "sha256":  "c8c0625ec7ce64f333a6b2a2d3b8358f1f83ad8a2709ba7736c29efe622cef55",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/1ab26200-05fd-4911-90f6-2065973fcec8.json",
+                      "sha256":  "a48ce89debcb9a90759c61b81739ef308cfbeca7ba082028a86e1e023442bf04",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/1d5f9cb9-ae5f-4535-bb07-a1824d8c28d8.json",
+                      "sha256":  "a2cc62a2728fc969469ea8bec2e8035585d8f39f0778857876bc309b04724325",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/1dd0c3e6-f17c-4830-a39d-5886e3e42034.json",
+                      "sha256":  "468edf74f6c18a15950e5da0d6886578e8afc2d1b5d2a9eade427470dff7a5f4",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/1fa981fb-1a8d-4ab2-bf4f-cf6fee7e8665.json",
+                      "sha256":  "950f8ddb0c32f26646a9996e9c7a6a7fcc52ddbab8c2b4ce9ad8419ad9ab50b0",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/1fb2badf-2f44-4756-919c-825381e5d287.json",
+                      "sha256":  "2cbb2de9655759f17b9453ccd0e2190a0490e4e17e9b3d80c2f27e00d6704b4c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/1fe260c2-8d16-4189-85cf-30549ef30e54.json",
+                      "sha256":  "350ba98e28676c01921d55fbfb6c4c8e313affd0e0d4239aa932ea667e78845d",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/227e91d1-18e3-4ecb-852d-5e812a89cffa.json",
+                      "sha256":  "ad0495dc1bd23ca2d01dda8c856904eaeffbb8b5d09ce842ffaaba20a1e1c8ab",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/22adf0a3-f558-4aca-a9df-c54f0937105b.json",
+                      "sha256":  "5db526d26ffcffafc49228ec929e11555acc106ef9c48df980d81bc3d0dce96e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/262f1a26-2635-43c3-8d2e-e5ea5386801e.json",
+                      "sha256":  "f3629f1d5800a391ca2942ea81be508aefcf0628507aea869d7f401ee858aecb",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/2a21ea02-972a-4387-943c-dec4db2e3d23.json",
+                      "sha256":  "0f21581b784daaa45d1e96d59c711460e48bb335f765bb0027afefada63f28cc",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/2aa40e9d-19ca-418f-baf3-3c0c63eb6dab.json",
+                      "sha256":  "e72d82978573e60b1fdc4224cdfd0300df3aa65ce68fd6d80b2dcfaa9249e19b",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/2db8ebb2-4749-440c-9bcd-1af0f2b85cfc.json",
+                      "sha256":  "7901686def1b9f1d25642fad4464ede3e277fa7b25862db227953847d7a72f23",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/2de7f333-97b8-41f8-9868-eebd7e234a7b.json",
+                      "sha256":  "ba27002aa0d63ea7bfda9817424f882dee0b237f60ef6e35d81e4b21496d52d8",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/2f5f7be3-0e4d-4736-a2c7-cbe4f5dc3b73.json",
+                      "sha256":  "8bf9ba1fc9fe43a1ab09ed1d42c0223e52925b8323610886dc5d1f11631ef927",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/2ff34ca4-9496-4f9b-b6d4-685df9678024.json",
+                      "sha256":  "58004bd17fb4b41dc37d02b8575fb0bdbfa5caa793d02ce0609677326fc76f2d",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/30934f21-b04f-4026-87b6-7d0053a39be1.json",
+                      "sha256":  "8de4f3480eea12d78771f783e01df46a1ab5c7c9d65d779d028e576b07e4195b",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/3243fb36-972c-422d-bd49-65f669b73375.json",
+                      "sha256":  "7320ce7f3714667e276d60d7aa8b0c234276953346c4d4e1864c0575feb86a56",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/34f1e1d0-4af6-442c-9029-2225448a90df.json",
+                      "sha256":  "6b50aea4e96a6f5d626b73e33b90658071b33130a001b4409aa5890d2b30a5fd",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/35574349-8519-4a73-86d2-dede237ec759.json",
+                      "sha256":  "158960cf06c638898d52db06afe7c22cff1370c574107e2d61df2461d50b5960",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/357d0662-808e-4fe2-95b0-6819afb27c9f.json",
+                      "sha256":  "86596618b01ea98a1eaf78e0797e98bcdcbce75cf76d22c4d2ab4f2947bd7a03",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/375792e7-e27c-48e3-a135-8e1481a4bad6.json",
+                      "sha256":  "8ec583c9449d3057af86e3b5a94e28a7499f8d39596743bbfbd5c849cdd25b6e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/3909c2ac-a534-4183-b7b5-4fabcc30bed2.json",
+                      "sha256":  "c4e08b66b98a97d7b2482e141c07a115b92abc34885035f458d87134415f91ce",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/3a8d25d7-c619-4856-a1b8-b6bbd73c46e3.json",
+                      "sha256":  "8a36ec2c5a7ea351f531c48d9128e4d608883afac07338275275637753196f45",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/3c641e84-d8d3-4100-89c8-e0ea83ea8cbd.json",
+                      "sha256":  "e4bc6eb2658f86b91707d608d5c49d17a4f0ff9048a6fadbc4e0d2eda1fbd06a",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/3e9282c0-f8f6-4c97-94a5-2c0b6ec63143.json",
+                      "sha256":  "a0a9b5111cd6c6d9181af37fbd0a1d90c05537f651095aea5ace85e65b70b5de",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/3ff55def-b802-4c2b-8630-855af580ce36.json",
+                      "sha256":  "96521fa8cb66d8019cbd09d84ee8daf77487ca196ca2ec75468beb24391c1c07",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/417c9953-0588-49b4-9b9e-add48f915271.json",
+                      "sha256":  "009eb10f823216fc655f9d4446e9c94d02ea2442aa8864ac0ab5275b9f2c4824",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/41ccea10-4dd4-4618-9ed2-9ce0e0cdd00f.json",
+                      "sha256":  "bcfee262fc1eef1fc36ec54427c8188f6b3bac82a5269e4e12aa4878ee7d2e2f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/42278b27-6525-4a0d-9275-038e92d3a472.json",
+                      "sha256":  "4a563071a9ef8ba9db25aa22bf955e2e043601fe5a6831c736f4de97b9e6e8df",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/43d5a66d-bc39-4485-bcfd-74376bbc2adc.json",
+                      "sha256":  "f95fee8b1ec6dca5b62d1496fd845ea5b64e64ab942e6768ab5aba9baa488d62",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/48cae051-ecc2-460f-a58b-d3f54ce7c154.json",
+                      "sha256":  "21fe1140940114a918e4e35e2157dbef167108cd81d802647318892d065b0fd7",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/49f9f4ca-7d1e-4c9f-97a3-c9bdadc95560.json",
+                      "sha256":  "b0046400cafd27bb1355270e6d0a7290c2a5990b53b2635ff68193a588c75fc4",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/4c1f3361-7540-419e-9c7b-7427f6ef3a16.json",
+                      "sha256":  "0a246aaf0a6c98b96a2dd96d37a80038dd56dc8311b9afc46ee2437836170bae",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/4dba0d00-fb3a-4846-9461-fbe4f752eebc.json",
+                      "sha256":  "3ab03c987dca207a4e4cdd76e01ba50adedccfcd7304b70dcaa6f8e0b190b0d6",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/501f8ff2-e6d0-4645-8406-403e605b08be.json",
+                      "sha256":  "6a6cd59b6a2405e0d55bbd85adb47ec26f9dcba3a5689227140afcfc9df74565",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/533b71f3-2527-4a43-930f-e38631f787d5.json",
+                      "sha256":  "72d6259bc6d411807c707e26acc4452d86c4b0f066c6edfe368ba05bce8b0070",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/537fd2cf-75fb-4957-9819-9c840a6f8815.json",
+                      "sha256":  "a29b0abe562b111ac45bbe19b59b1332d0ea3e3718127db4b543198f4f70fb30",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/5536623c-a90e-4b44-8c6f-6622f7e2a7f6.json",
+                      "sha256":  "e24c39a451481471a3d5612aa8670397db26c038dd6a05c9b9597ef273cb9eec",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/58d39e1c-cefe-43ed-b645-3a135ab8b3c6.json",
+                      "sha256":  "6cb1cce8240eb64c760ee00d2cc4b8af425c474668ab1e4b0b82df0a505e95ed",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/58e0883d-64fe-4a28-83c5-4c7938ee4af4.json",
+                      "sha256":  "25dc6158a72932f3ba80eac2629cb437d0ce322ad2e537efe03d942fe9861700",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/5982153c-b5a0-4944-915f-e3a21aee1dae.json",
+                      "sha256":  "b856ab89d3e5920f3e301d064d96d94beb63c41c4cad0fcc84887f020f366960",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/5affdafb-05e8-4272-bdb4-fbec576cd93a.json",
+                      "sha256":  "c58d7aaf71fa291a7e26c8d70a90d74b9e94d247e65a6e76b64d28f5232b4027",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/5be8af34-7448-49e1-bc36-8012460cc50d.json",
+                      "sha256":  "08ba54ded26dfcc431c16faf0849b41fa9985c9bcd8e7115fd5482bd5cfbfef9",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/5cf81ba1-8bf1-49c4-b9fa-cea144e2fb88.json",
+                      "sha256":  "38031086285a3dd9cf4a0bec99bdf771d16bb7a10c2e650e9610283f070ad06a",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/5ecc7588-dd14-41f2-85ee-095c38087a97.json",
+                      "sha256":  "f33b22b06e9660fb25bd46bf17d104b5dddcf0676d8846cc5cb8e6cc60181683",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/5fd549eb-2c4e-465e-b941-3d7722564842.json",
+                      "sha256":  "dfc3c80812b1c2034446af87fcc76102ae55424abb327c110d1fea6115774897",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/61d193f7-bb97-498d-bf83-9aea16c2dd8f.json",
+                      "sha256":  "4bdf3fb3774cb6233982842c8903374a8d0c86f702ed715063c388dfe2a5908d",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/62e83820-67cb-4a47-93ca-bb66ec328245.json",
+                      "sha256":  "3224fd8355eb9e65cd77c711753cc42eb34de93968f9ecf1ec3b465fba317e2c",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/63336468-7c27-4dac-a876-8195e48263a9.json",
+                      "sha256":  "a8a8f3d48719221063234254dcb6357ab7c5a5e13974169fe2f0f0364a5511b4",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/636f536d-0743-46f0-a5dc-8dd23cd5260e.json",
+                      "sha256":  "0495014be08ddf784b4b0ce614452b7d552b1c8eba1085ee396ccc3549062728",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/63f21d59-2d16-4573-a989-819d8896389b.json",
+                      "sha256":  "5ebdd9df47d39c97a1f08af0aa319ae8bec64606a42fd2d6ff8cd7280bb875ea",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/660d50d3-23e5-47e9-8ce6-052d690338ef.json",
+                      "sha256":  "e1ed88a70d6efd23629c8851496266dca2dafb590667dd24f86bfebe056954ec",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/66c38daa-7f09-42f1-906c-f297a0b0141b.json",
+                      "sha256":  "fe72d282d157bbe2c99a9a32b799fad58fec9771a2484a4509d15df7f854235f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/66de78a1-f7e3-4d5d-8a8f-082518951840.json",
+                      "sha256":  "6f0df2f9ccac23ab93224663328bd6cc9cd28cc6618d6751a31371b4c876d73c",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/66ef56bc-c755-4fd1-bdf8-848250db32a0.json",
+                      "sha256":  "67ee888dd07c34cb008dfec20084aa30972e2dd68d3a1cc24e25a2c2c3ad2f48",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/68613dd4-330e-48de-b11c-ab44c3f32d8d.json",
+                      "sha256":  "0500aab11e4c4c61b57d7cd9588f96242653653cfb83ca1984a0b359f2df3eae",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/69549b6c-5f34-48d9-a95c-f96ed791d635.json",
+                      "sha256":  "c33d05a76f4211374ea970abf46e3c066509ce5050495f5b8ae64ce940068070",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/6a7e872e-484d-44ac-b11d-34decad425f2.json",
+                      "sha256":  "f7930b0daa73ac88734c79b1ba213637193bb1e73f057a113179e64a3c2ed2e8",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/6af47604-e4b2-4a0e-95e0-e75317e1c851.json",
+                      "sha256":  "eddf887450f207443ebd40f3177d7af000510a9cb85ad1b34bf50ab848adc092",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/6d6318d9-16c5-4d48-8817-4d33e0d5e9a8.json",
+                      "sha256":  "30c42a60ccdd1621a91695b061ad4f2d7df1d733f6aa7b29515c443478c0826c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/6e58bf9c-f342-4797-9f79-6e4708dc6fca.json",
+                      "sha256":  "54c4880c45edfffc834ab3898e88ce08611f8d84f3a0105faa2f0009679b451b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/6f909537-d321-4876-8f46-c9c8221424af.json",
+                      "sha256":  "6f66993a13fec8f3a9828cd1a4bda6de61fbfb460d5c8784596cd9b7c86ceec6",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/70ce6942-af11-44b6-b3ca-24abbc857e95.json",
+                      "sha256":  "97fa236c70f6e156568932dd44a28c69e64264d92b8cd807e64aaf249a38bdc9",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/71330b7c-81bd-4bae-96d5-4d7db1edcf42.json",
+                      "sha256":  "78fbbeef07f09fc62ff63aacf39bd3197e0bd2b4eb38770b377d4132eb34917f",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/72109ced-a65f-4e8e-af3f-c326af777317.json",
+                      "sha256":  "954830566ffa3f0024f70f7a6d9b7571529f5062ae0641e983e4a4bfdcfe0c8b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/7268d687-a9ee-46f3-9a5f-aa03a64daaf5.json",
+                      "sha256":  "270253497e19777be96d27d109b2ed7d511a8a1410731abdacd8edbf0ef66b6e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/72fa0a33-3f7b-4715-b4df-381c0be6076d.json",
+                      "sha256":  "49627d35289a4dba8e26fb670d321291ab91ca0c3e394fac8a062afe7cde26c1",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/73a64f3f-526a-4db7-b2ef-392d629f0bd6.json",
+                      "sha256":  "c687ab568413cf4ca3cd17d1a5f8fed183a6ba65c7432e6cf240d463468cd607",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/73f64a9a-015c-4ebf-91c5-8b08cc163bcd.json",
+                      "sha256":  "f65ddc2e43a331f1b0c47150c7d30cc79f9d2436b27da4d8e66c03c0d5dd23dd",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/74641fa6-32fc-4411-b297-78631d89e581.json",
+                      "sha256":  "6d51b800fe0141468633a383e500854c9db1fa6ddb68d0a6e483b7be5fe5de9b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/76e66faa-d124-4a7a-abac-de2b64e9ee8c.json",
+                      "sha256":  "00327150c95596d8b8198cf1f41458a44f3498fd1a216af4d88139511e7473a9",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/78564607-0593-4de6-865f-8839620125d9.json",
+                      "sha256":  "940d48c6df7ab0cd1b60731126a1f327a670da2e777c717d14ab021514f3fc75",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/7af693a6-e4b9-46e9-92bf-15525101235b.json",
+                      "sha256":  "b45d5c22a848de91d83dbbaf0383de67e1eb6ba3b34f137b59ebe98cb50eed2c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/7c186665-edd0-4c3b-94ea-246ce98704ec.json",
+                      "sha256":  "670801421516d07453702182846db8d0d8227edc8470030ca3e039e87517f14f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/7e13918a-358e-4657-aecc-1f27157a2acf.json",
+                      "sha256":  "0563157a24ec37a0f3486ee9d4124f8eb63ab13fa7224dfcd322f469478d02e8",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/7e22dd42-829d-422d-8ce2-ad8c9ae47488.json",
+                      "sha256":  "c01d015b2e304c661560789778d911a3a17fb6953b4c37b398bc1886e97ab168",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/7f123d37-cd65-4cc9-a241-ee7f2e0bd8fe.json",
+                      "sha256":  "5eb60eb2d7357ce65d38b9ebba399762b6388be9e1e31cfd939c8f61d4f28d0b",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/80243d93-72d6-4ae6-90d5-eb7e063c8dae.json",
+                      "sha256":  "62cfab2724f81518ff04beff67d3b90091bd3bc552d51f4199f34164cf30b281",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/81864af9-7c46-4599-9c74-abf1fbf373eb.json",
+                      "sha256":  "393e9d5f958f2493ad650d6cd9a91f0c225380ee4e5006a97669a0b65b2349a6",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/83a1780f-cdae-44e1-87b3-e7109b45dd0f.json",
+                      "sha256":  "e676ff967daea56f123fde3acc4cab6907f9c8068de8d168d9bcdadc76b62517",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/84557c17-5805-47c2-9fe4-04fb82d2c395.json",
+                      "sha256":  "73e1775c9cc42c628d8bdbe8b05d724cb2a843d5ed23f1dd83e8d87931608d22",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/85420769-3f1f-483e-b7c4-81b8702ec7b1.json",
+                      "sha256":  "2d47f832a9f675c525b10562b1f22745a0b3d7a8c5bfe5753b0e2116d12e921d",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/85ba9717-4db1-4f8e-97b9-b7cc21a3badd.json",
+                      "sha256":  "c4f531944e0c69d4e17bea011b78fe00192b41fa972b063013818916ea96c744",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/8817e222-e281-4cdf-833e-14851977d7f4.json",
+                      "sha256":  "afb270e8452a15a67ab87faf0594f83bd80695569ed72da8e73dbeefe98d7439",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/895856cb-0c44-48ae-b1d4-b4fc4d7f4542.json",
+                      "sha256":  "5387bf5a1ee2a2f24d8bc6c2cbbc8541d3fdd9baa1b6a7efca062023db1961e0",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/8a0a2d74-6673-4912-965b-0f95566549c3.json",
+                      "sha256":  "d83c27ed9ee6594d40712c4576381dca05218b266f86f34547827ef46a7f7c21",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/8bb7dc75-8a6e-4828-a6c4-9ba5571da01e.json",
+                      "sha256":  "fed5b1426d47058af4f9e54af8d9f1700ec6e50dc9cb23be873a96dfaa9b5749",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/8c725bd9-223f-4f66-ab28-769e19be167e.json",
+                      "sha256":  "ffd183f97a7e44a67a3b95c32f9fbbbcdedf4c946efdf45d3e00490d2e65662a",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/8f24eae4-1395-412d-8bae-cc2a3110260b.json",
+                      "sha256":  "bbaa1fded589d91ab0001d4131ed56c75d0ed2193864c609a2573cb8c7df4ac6",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/8f80add2-2f73-4ca9-85c5-d63df4d8dc5f.json",
+                      "sha256":  "53506db5e96da5df7b8a1594c15d67be1d9bb2fe155b580f990da8bdf94c0648",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/91a54376-64ce-41c5-8c2d-8ed82d571722.json",
+                      "sha256":  "f89b27c3b47e214a856d817118a619fd572d5531dc6cc51cbb5b547eb13385f0",
+                      "bytes":  930
+                  },
+                  {
+                      "path":  ".audit/decision-records/92d31564-7480-490a-95e1-5ac1b07c1f80.json",
+                      "sha256":  "d6487b19f1db5478babb5a7e2daae54e1e9ee9745c7b1e2846409098dc2822a5",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/95867c68-5598-44ff-9f1f-3121c6dc3bd5.json",
+                      "sha256":  "5186325c7fa98f9f9f7789a1d7927e9c440332544c9f8f7a3eb37ddf057782d4",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/9587073e-a669-4644-ab12-ec3013856e89.json",
+                      "sha256":  "99d4406ce81f628ace442f46d7993d37b1f2b364442f594558cd808e5241ccdd",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/96e1e64a-b01b-4363-beb5-f12f3f6c2ed6.json",
+                      "sha256":  "33d081eed0dd5f5a8b1ff642fa7fb3c13136b968881f05b9f7808c7f9f56ddea",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/979600e8-de6d-4e1d-8217-4c2f317e926a.json",
+                      "sha256":  "a17c94d436c82ddad759270bdf9868d9c04b7d5af82d9a8b5c457731a9db7a5e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/987bb04e-e622-4638-8d1d-23b39643ef33.json",
+                      "sha256":  "79845211256a9b5aec1685d9d06d1eb333108d816a11e21efe73a0ff83b499da",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/98eb3f04-a897-4f78-b04c-7cdeebd20747.json",
+                      "sha256":  "574324a5b2928a1013beea5ee714bba1c444cf61579b6e552a2bcde234e356d3",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/9b0007fa-5bda-45e6-811f-2777ad7b4e58.json",
+                      "sha256":  "d6746835e250e8ae215433117c0d5988135d28f23a559a099bd9bd8954d76627",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/9c318dc6-7996-41bf-8ecf-550383acaca6.json",
+                      "sha256":  "1431148d99a0a027cb078cd0f2bb37e3c95b1ad0eae65760c54c623300a08bb5",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/9ccef42d-0319-4cc4-bd14-cd5ba2a19347.json",
+                      "sha256":  "0f78e1f736454b0a7001ca4cc3e8e230488cc48c9292a1f09c543e1e94609045",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/9e94c426-dd22-46cf-a033-87ba911a5474.json",
+                      "sha256":  "712a03f7d38ebd5070aaa295a334b8f5e3eb13408f67870783c7eeba503fbc9c",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/9fe66b14-04a2-44f5-8bed-100cd82c0501.json",
+                      "sha256":  "90ea93d05847bc88843f86bd36566228883f48bab625f2836454d600cf87c48f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/a1753550-34f8-4419-a71e-47fee008c10b.json",
+                      "sha256":  "ce6c725658ba12910ecff2372b6262805cadf3b518de30d96da6eeaea3076f60",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/a369a788-34d6-47f9-8827-79726cbb5573.json",
+                      "sha256":  "22ea371cf0c7cc49736defd8886f59713049484bf0d4a38efdd59756b09fcdb3",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/a3d726db-4710-4987-a44a-445f0e5b931b.json",
+                      "sha256":  "788931552ad0eb505e3f4eb98c24afc3f6aba14b86234fcde669b3fd0f24e213",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/a422ce91-363c-4415-8146-e83cb8b69c40.json",
+                      "sha256":  "a1880601ba9710f38f9a641a2f926264763b96c5e53edc8f65b5ce8ece5a9422",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/a611a962-5784-4ea3-b5f3-7592e94b519a.json",
+                      "sha256":  "6d77a48cf01b25e715104a455db2ac55d29e1e125408cc33a329b68ba84990d3",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/a83f3297-b8fe-43f2-b045-1d3c0fa9e13d.json",
+                      "sha256":  "9fd77f79373a7be81aef46c32dc4737a7d51c36863f6351668d0bf7073774b9f",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/b0d9bff5-73ab-4ace-a07d-09f30c1e58d7.json",
+                      "sha256":  "6e2ec04b5fa52efc7f9cf3781ced818e3f4b2aea3f623da83de49d1712c96a8b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/b40175e0-a4aa-40ca-81e6-020834cf289e.json",
+                      "sha256":  "60e92ba2d453a297a3d8796462a7e9a82bdfe1965c07af4f878070a61b3ec345",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/b5fd279c-e107-4547-b027-6390688f4cc0.json",
+                      "sha256":  "673b904c5c47f57a34c7c2c3f8f4e4990534a6aeb805f5410e1dfeac855649b4",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/b6d59b48-0c7b-44f9-a6bf-2f610ded9ff6.json",
+                      "sha256":  "fc13e0195cecf1cb8206ca5b7a4d90035718c1ca053a17b4cf523018c7926a1a",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/b90a3100-235b-42d7-a6e1-5f20b7c67412.json",
+                      "sha256":  "69ecbe0df813f5237b146afa2f74e16574beb84a10637ad7b3321e6ba5a095bb",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/bc9dfa9f-d00e-496a-86f4-c3c7ef48a745.json",
+                      "sha256":  "ef6dccb6ae578d88cd1dfb59c2c55a7deb2f17c78eae48497e6a3c6bc6e96f42",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/bd5eca20-a2e3-4329-9d67-795fa8771710.json",
+                      "sha256":  "f590386dcd9dff4d605973f687ea2f33de6f9b8d4e366b00eaad9e1ccc321966",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/bedff492-187f-4d71-973c-ecf8bbc69152.json",
+                      "sha256":  "b6ab9fae30ae924b678f166a29fc9c270c202bc972f77e6b98c80567ed536af2",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/bf08ffbf-5d3f-4fe8-9bce-f77fedea8010.json",
+                      "sha256":  "3bbcf426d2511d413d86d8306aa98beb655dd91dd28428599c6926defb1f3e56",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/c0ea10c3-94b8-4223-93af-2e687caf92f8.json",
+                      "sha256":  "302e785893cdf7002a301fa1c2bd3f3585b1d2513f5eadc2593b257050592e5f",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/c1ae6fa3-c33c-47fb-9799-80c40d989b16.json",
+                      "sha256":  "09cf4c8440adcf4fdfa594550aacd3ceb723348b885fa9f85b3ecedacdbdbc91",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/c7d22863-48c9-4cdb-87f3-fc578ebcbc63.json",
+                      "sha256":  "e3edfb28d244e44b1ffc463f17f86655a52873b65798a79523ba0b0f4bb84c4a",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/c87f9e40-f42c-42c9-8ac8-7c8bb38d7818.json",
+                      "sha256":  "6058cd80b3746b1469937dec74c0940c13414fd5386c2d0c20b00bc97e2705e4",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/c94ab46b-6cd2-425d-bb03-fbec9682557d.json",
+                      "sha256":  "27f2e0b3e9bfc5982a101d3999cea8474366756f47fea33722112908e0457e0b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/ca7b94ae-268f-47ee-8f68-e39086f486f0.json",
+                      "sha256":  "60af2a12505c04fc7b865727df9001a7bd04282e37df4d08898a17abef699ee3",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/cae41429-7dbb-42d6-abca-a90cfdc29c6e.json",
+                      "sha256":  "b18314d1dd456d8b059519bfb75ff02e911c88c3dd19e633047201e02f8dae9b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/cbad8510-d851-4f89-91d4-b567da0f135b.json",
+                      "sha256":  "5a63dc177c9dcd4a89b2417a989529603589224746cf771cbaa37d1e1ffa133f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/cc3c7ffe-270e-4520-8d3e-a1ac62dedb1d.json",
+                      "sha256":  "e49a5498077f3968181a016bebbb89309cc9a462d6ae94b56516533a5b1ed98f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/cd22cc6a-1e37-47a2-a467-bb1065e0a7b7.json",
+                      "sha256":  "7c47488168d86fd2b282a21019f6b9394a90efde808cbe9e6b08344db6a6224c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/ce457d50-e4bd-4ac0-93ee-fa2322b04aa4.json",
+                      "sha256":  "9726b39ea7231bc72711f521cba4a6f93d358ddc9f08372dec10a53ff42a63ba",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/ce92f9b7-e442-4ad9-b03b-9cba23f3bab7.json",
+                      "sha256":  "e65bc96b042f97f33521dc73f564d91404e993894a1f3a9e1ab59070e5fe3634",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/cebec122-d91b-43a0-8ef8-bfe3e4b8fe0e.json",
+                      "sha256":  "dd847831198680681fcd59cbeaaff200a20bbc3ef665f3f6c4100cf7ceef407e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/d0d90200-0234-4140-b7e1-9ac97862d628.json",
+                      "sha256":  "315189a586980fc145036802a95505b52c9e4f43691ae9b703acef9605e0dfbc",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/d1de3078-b4dc-41a9-b85d-191bc8fe2131.json",
+                      "sha256":  "2513db7a2b97b1b03ceaf927aa56eb766613f21be89e8c2cefca95e549c5acc8",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/d22f5998-7488-47f1-8e78-42ed83628226.json",
+                      "sha256":  "c8ba10a2b6ff5303472eaa099a3141f89d5bc700b9b02ce4976488fdfe01331a",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/d295b8b4-5612-4f2b-8ff0-8b72ccf91ee7.json",
+                      "sha256":  "19dc68b3834f6d283982061164588055798e27cabdad9f37d914f072b377af01",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/d3a6c81c-9805-46c3-bf35-fc0d6eb6dbfa.json",
+                      "sha256":  "e57915a63f9b38b2002e6cbf84bf7b277a7ef7de804b4ca3f2796ae8424cbb33",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/d722726d-9c00-4262-93f4-790cacad85a8.json",
+                      "sha256":  "8d53f2f0c410fb76bec2e43febcb378c113e1d277d9a76fd9724d7753474f454",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/d74d534b-62e7-4f6a-8933-9ce3003ecb31.json",
+                      "sha256":  "5262a208daad5eb089c3a799a4803de21309592a950ae4f969487d26da09e0a0",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/d78dc2d5-ad58-4702-affb-b003dc6b3af8.json",
+                      "sha256":  "18fb3f50206a8f3df0b7a01d4886c7d5c9741e0f9ae23cdb94e0c557a02e62b6",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/d8e63c61-72e6-4e98-b034-7d401b3bf261.json",
+                      "sha256":  "3880748e43b2cfed057717f30527d1a2356f1068287ad35bfa87caf74fb3c582",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/da367ece-7857-46c5-911b-0aae903bba72.json",
+                      "sha256":  "93ffc9d233cb95e7c1afc76cbdf6016125d609753bb1b550ee150199b05e0b44",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/dd4cb6b1-ce6d-476e-a399-ae8180aac6aa.json",
+                      "sha256":  "ea865e1879e5c45c379ded3357b3d882dc8684b612efe4508e502054561c095a",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/ddecaacf-2745-4fc8-952b-a318d06f0e5c.json",
+                      "sha256":  "ee7487f5216bf9eb94d30c8b0e19a5962b9c8e940b241139baae15ff3edb32b8",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/df335727-59bf-4a7b-aba2-7d6780c4f690.json",
+                      "sha256":  "b9ce6323c9f19fc9e001691203ae0032da373bae28c24971cb52498b602ada4d",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/e06bf11e-7a1d-44d8-b7b2-b6e3ad8c8d64.json",
+                      "sha256":  "20c9cb04bc077a52b79477ede11de282f4bb42a465697d780a5a4333385524d7",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/e69bd76e-f373-4ba1-b01a-9ff7f8556ec5.json",
+                      "sha256":  "81dbe23fe5ea825a94b2de38a858422a22a2842a84cee96be6f6df2a0783779a",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/e73ac610-d16a-497c-baee-18ddb5ff5dd5.json",
+                      "sha256":  "859b6417379d03bfd09afa2bff41cc3a7745215c19b56c5fbdf6e3e7d89f6645",
+                      "bytes":  930
+                  },
+                  {
+                      "path":  ".audit/decision-records/e8b911e6-2b93-4e3b-8c51-4b24dc9c1aa4.json",
+                      "sha256":  "82125cde1f9066c3c329f3a8c7d6d0c4cc444bdde07d855076843a460dc4e095",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/e98ab13d-7c3b-4ad0-a961-5ad3152428c9.json",
+                      "sha256":  "5d16d8875213251e25c43ed65b30000b28d86a1076806eb07b5e0e4ddb29bfd4",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/eb0aaf68-4014-4612-bc9f-9f26bde41f76.json",
+                      "sha256":  "2e959c8437c21a236f9e9f5d7818a53c38e72f1539d44364e447798e60cbe1ab",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/eb6b2dfd-3c7e-4467-b8d2-a3c68571c338.json",
+                      "sha256":  "8c89a2187327ea29ff18aa3bfde1ae34e4d82c533f007d37c07358d1f0bf6057",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/ef46a653-0ee7-4221-b32f-b0b481767876.json",
+                      "sha256":  "d5bcbc1ee541a4f1959a4b0fb6cb5644395f5c153c4ba37b0740616f4823ce53",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/f11aa5bb-42b5-4520-8c72-1aefd3f77b2a.json",
+                      "sha256":  "baf77967faf2f184803e9e9757546c7253d2270f9d3eeed7a8ed21664e982b33",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/f3534805-50a2-4d47-93a8-b54eef657f9e.json",
+                      "sha256":  "d05d310f416c8333d0542b38e588934f024c70ae1e783645f0d1a462d9280de8",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/decision-records/f4c95b5a-8875-4ba3-8b28-95decd7f71ea.json",
+                      "sha256":  "e3bc6732139130d2f72b43b110e3c7df2495bf4b14c73f1444b6eeae854125c5",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/f66c12d8-87bb-40ee-b491-03604dcbae6e.json",
+                      "sha256":  "e6ae01a409d9d4ae1d32fe0d522005de79fd1161640a36b7aaf58e56c3b4c883",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/fa347803-47b5-4eb3-8226-7e05180ef0de.json",
+                      "sha256":  "c413b44ba641db2ee53dd352c4a4465407f229668e7de5280d249ff88f19916d",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/decision-records/fb214c9c-8d2d-422b-b05c-468022c00fbd.json",
+                      "sha256":  "950ef30acb97b859b6043bf00e7d22f601b68f6033a529a13641072a1b67d351",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/decision-records/fd087203-0ca6-4939-a448-20fd3147ddcc.json",
+                      "sha256":  "eabe7c242cc6126f8eb19681eb05438242ff81670f89b61c60076a84f1d68a04",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/execution/execution-state.manual-replay-test.json",
+                      "sha256":  "85026577edc4c3ada86685ec1ab292785ec778944bbe1c7ef8f5843ab4405e7c",
+                      "bytes":  220
+                  },
+                  {
+                      "path":  ".audit/execution/execution-state.manual-replay-test-2.json",
+                      "sha256":  "6089ccabc2acee656035f8273ee8aca14f9030cdc726f69a12d85bd7f9fa50e7",
+                      "bytes":  222
+                  },
+                  {
+                      "path":  ".audit/execution/execution-state.manual-replay-test-3.json",
+                      "sha256":  "38ecaaf3e27557d8456943400d054b5bc8251cd2e2e2c45c5a5c6c108424b386",
+                      "bytes":  222
+                  },
+                  {
+                      "path":  ".audit/execution/execution-state.manual-test-1780396623958.json",
+                      "sha256":  "b836a4802a92390d35048da927d121b8bff74650b0e111c0d7c8473c56788fee",
+                      "bytes":  178
+                  },
+                  {
+                      "path":  ".audit/execution/execution-state.manual-test-1780396696080.json",
+                      "sha256":  "ee7f25a2a057dea2782b3c658fdc8c982855f36a3ba53ed38e4524cb111a8560",
+                      "bytes":  178
+                  },
+                  {
+                      "path":  ".audit/execution/execution-state.manual-test-1780396779849.json",
+                      "sha256":  "50a8b0f5bb630951603784d2c5e65c11f00c242b1d98b115caf1938d381d97bd",
+                      "bytes":  225
+                  },
+                  {
+                      "path":  ".audit/execution/execution-state.manual-test-1780396846977.json",
+                      "sha256":  "b83c36bf54933601a8cac2c71c0535c7bf4819800bc711885ca97df336718558",
+                      "bytes":  227
+                  },
+                  {
+                      "path":  ".audit/execution/run-snapshot.manual-replay-test.json",
+                      "sha256":  "733f6bd25f434deafe5864866e8233e0744e561bfaaf6b9ee036b2b5af8d6bbb",
+                      "bytes":  369
+                  },
+                  {
+                      "path":  ".audit/execution/run-snapshot.manual-replay-test-2.json",
+                      "sha256":  "ff925eb4cb3247610ba731a6eae499a41f20226d66159729d4b259e71fa9554b",
+                      "bytes":  371
+                  },
+                  {
+                      "path":  ".audit/execution/run-snapshot.manual-replay-test-3.json",
+                      "sha256":  "0feddea87436cb9b4a0d5c8c3bebb22b7d85acc2aba4e2ce3e6f828b10e9d8d2",
+                      "bytes":  371
+                  },
+                  {
+                      "path":  ".audit/execution/run-snapshot.manual-test-1780396696080.json",
+                      "sha256":  "26e25066675f22935337367a8349483644b479ae0d6b43c17f809819590cac05",
+                      "bytes":  376
+                  },
+                  {
+                      "path":  ".audit/execution/run-snapshot.manual-test-1780396779849.json",
+                      "sha256":  "4cfb0d225b889985550499fe90a4521f9bede9604ea7790343e2eb5d10267861",
+                      "bytes":  376
+                  },
+                  {
+                      "path":  ".audit/execution/run-snapshot.manual-test-1780396846977.json",
+                      "sha256":  "c5797f8b7fa4f683644600759075a31662857bad1648dda4e4b4894bacb076e3",
+                      "bytes":  376
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/01589c08-1938-41f0-9647-ac4cdb252f39.json",
+                      "sha256":  "a1841a5a927e082a8cf70bccd979d2c776384906891f2db8a51d17d166a4db6c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/020d3dfb-d2b5-42de-908b-fa5ee633607a.json",
+                      "sha256":  "ce1602a6a82c0ecb518ce8d68459cea30be35cbc0f7885f497419326d19068b6",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/0444e3e5-9f83-463b-84c1-8563ae60637c.json",
+                      "sha256":  "08ed82d4acc677ea72dfb22e0095f7a65601a3debcfebce82156ac662a2000cf",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/04ae93ef-9649-4dfd-ac27-bc8c0114194b.json",
+                      "sha256":  "d41b94aa53afc98455018d1fc1c0f072faa0e4ef7ffaab7929dbb8c42f14b4c9",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/0892e4b5-1795-43a8-a843-817cf44f5a73.json",
+                      "sha256":  "42cbadce1f14a1e05296a58a5b58211c73e152a2d427a05c27fd00ba80f803e2",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/0947f277-8908-402f-94c4-aa4e6971e554.json",
+                      "sha256":  "3aadcd424f9f097e14ac6137aa53b96024a93cd4b6b161db229f3f2f725e682b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/0ea5741c-d854-4fad-8650-3588869183e9.json",
+                      "sha256":  "45d1157af9b40d1d4f3795fee502606566b1533ebba8b0a884c43c58ea30e1a5",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/0f87a823-9b7e-4090-bda6-26f9420be2a1.json",
+                      "sha256":  "7c95fc3d0d33bb2d447cf154b6bc6e7506816a7d8780303705dfa947913931e4",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/118fdc05-f34e-485d-8df9-b9eb7ea98a41.json",
+                      "sha256":  "90a64067183a7b84d13cd4aeb5a14df63842eec045f01dbf537d029a812bce98",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/13a3db7f-8812-43f5-a97b-7a266a10e474.json",
+                      "sha256":  "ddd295347af75020470ccfb5a0c615ccc1ef4327526ce29fdeae96ff63631b26",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/18d07067-17ed-49a3-b7d0-759171941eff.json",
+                      "sha256":  "28aab5cd6b9951bd8ea6fabec7132fc6f157bb4869d18929907a9b55097691b9",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/1d5f9cb9-ae5f-4535-bb07-a1824d8c28d8.json",
+                      "sha256":  "a2cc62a2728fc969469ea8bec2e8035585d8f39f0778857876bc309b04724325",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/1fa981fb-1a8d-4ab2-bf4f-cf6fee7e8665.json",
+                      "sha256":  "950f8ddb0c32f26646a9996e9c7a6a7fcc52ddbab8c2b4ce9ad8419ad9ab50b0",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/1fe260c2-8d16-4189-85cf-30549ef30e54.json",
+                      "sha256":  "350ba98e28676c01921d55fbfb6c4c8e313affd0e0d4239aa932ea667e78845d",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/227e91d1-18e3-4ecb-852d-5e812a89cffa.json",
+                      "sha256":  "ad0495dc1bd23ca2d01dda8c856904eaeffbb8b5d09ce842ffaaba20a1e1c8ab",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/22adf0a3-f558-4aca-a9df-c54f0937105b.json",
+                      "sha256":  "5db526d26ffcffafc49228ec929e11555acc106ef9c48df980d81bc3d0dce96e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/262f1a26-2635-43c3-8d2e-e5ea5386801e.json",
+                      "sha256":  "f3629f1d5800a391ca2942ea81be508aefcf0628507aea869d7f401ee858aecb",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/2a21ea02-972a-4387-943c-dec4db2e3d23.json",
+                      "sha256":  "0f21581b784daaa45d1e96d59c711460e48bb335f765bb0027afefada63f28cc",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/2aa40e9d-19ca-418f-baf3-3c0c63eb6dab.json",
+                      "sha256":  "e72d82978573e60b1fdc4224cdfd0300df3aa65ce68fd6d80b2dcfaa9249e19b",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/2db8ebb2-4749-440c-9bcd-1af0f2b85cfc.json",
+                      "sha256":  "7901686def1b9f1d25642fad4464ede3e277fa7b25862db227953847d7a72f23",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/2de7f333-97b8-41f8-9868-eebd7e234a7b.json",
+                      "sha256":  "ba27002aa0d63ea7bfda9817424f882dee0b237f60ef6e35d81e4b21496d52d8",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/34f1e1d0-4af6-442c-9029-2225448a90df.json",
+                      "sha256":  "6b50aea4e96a6f5d626b73e33b90658071b33130a001b4409aa5890d2b30a5fd",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/357d0662-808e-4fe2-95b0-6819afb27c9f.json",
+                      "sha256":  "86596618b01ea98a1eaf78e0797e98bcdcbce75cf76d22c4d2ab4f2947bd7a03",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/3a8d25d7-c619-4856-a1b8-b6bbd73c46e3.json",
+                      "sha256":  "8a36ec2c5a7ea351f531c48d9128e4d608883afac07338275275637753196f45",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/3c641e84-d8d3-4100-89c8-e0ea83ea8cbd.json",
+                      "sha256":  "e4bc6eb2658f86b91707d608d5c49d17a4f0ff9048a6fadbc4e0d2eda1fbd06a",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/417c9953-0588-49b4-9b9e-add48f915271.json",
+                      "sha256":  "009eb10f823216fc655f9d4446e9c94d02ea2442aa8864ac0ab5275b9f2c4824",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/41ccea10-4dd4-4618-9ed2-9ce0e0cdd00f.json",
+                      "sha256":  "bcfee262fc1eef1fc36ec54427c8188f6b3bac82a5269e4e12aa4878ee7d2e2f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/42278b27-6525-4a0d-9275-038e92d3a472.json",
+                      "sha256":  "4a563071a9ef8ba9db25aa22bf955e2e043601fe5a6831c736f4de97b9e6e8df",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/4424864f-2f94-47a2-9d54-a44236238c11.json",
+                      "sha256":  "76bf09ec1d6309f2f1237a4fc81aa6b8309967fbe52dde72c03d5b9c9b342de0",
+                      "bytes":  918
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/48cae051-ecc2-460f-a58b-d3f54ce7c154.json",
+                      "sha256":  "21fe1140940114a918e4e35e2157dbef167108cd81d802647318892d065b0fd7",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/4dba0d00-fb3a-4846-9461-fbe4f752eebc.json",
+                      "sha256":  "3ab03c987dca207a4e4cdd76e01ba50adedccfcd7304b70dcaa6f8e0b190b0d6",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/533b71f3-2527-4a43-930f-e38631f787d5.json",
+                      "sha256":  "72d6259bc6d411807c707e26acc4452d86c4b0f066c6edfe368ba05bce8b0070",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/537fd2cf-75fb-4957-9819-9c840a6f8815.json",
+                      "sha256":  "a29b0abe562b111ac45bbe19b59b1332d0ea3e3718127db4b543198f4f70fb30",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/5536623c-a90e-4b44-8c6f-6622f7e2a7f6.json",
+                      "sha256":  "e24c39a451481471a3d5612aa8670397db26c038dd6a05c9b9597ef273cb9eec",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/5affdafb-05e8-4272-bdb4-fbec576cd93a.json",
+                      "sha256":  "c58d7aaf71fa291a7e26c8d70a90d74b9e94d247e65a6e76b64d28f5232b4027",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/5be8af34-7448-49e1-bc36-8012460cc50d.json",
+                      "sha256":  "08ba54ded26dfcc431c16faf0849b41fa9985c9bcd8e7115fd5482bd5cfbfef9",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/5ecc7588-dd14-41f2-85ee-095c38087a97.json",
+                      "sha256":  "f33b22b06e9660fb25bd46bf17d104b5dddcf0676d8846cc5cb8e6cc60181683",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/5fd549eb-2c4e-465e-b941-3d7722564842.json",
+                      "sha256":  "dfc3c80812b1c2034446af87fcc76102ae55424abb327c110d1fea6115774897",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/61d193f7-bb97-498d-bf83-9aea16c2dd8f.json",
+                      "sha256":  "4bdf3fb3774cb6233982842c8903374a8d0c86f702ed715063c388dfe2a5908d",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/62e83820-67cb-4a47-93ca-bb66ec328245.json",
+                      "sha256":  "3224fd8355eb9e65cd77c711753cc42eb34de93968f9ecf1ec3b465fba317e2c",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/63336468-7c27-4dac-a876-8195e48263a9.json",
+                      "sha256":  "a8a8f3d48719221063234254dcb6357ab7c5a5e13974169fe2f0f0364a5511b4",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/63f21d59-2d16-4573-a989-819d8896389b.json",
+                      "sha256":  "5ebdd9df47d39c97a1f08af0aa319ae8bec64606a42fd2d6ff8cd7280bb875ea",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/66c38daa-7f09-42f1-906c-f297a0b0141b.json",
+                      "sha256":  "fe72d282d157bbe2c99a9a32b799fad58fec9771a2484a4509d15df7f854235f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/66de78a1-f7e3-4d5d-8a8f-082518951840.json",
+                      "sha256":  "6f0df2f9ccac23ab93224663328bd6cc9cd28cc6618d6751a31371b4c876d73c",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/66ef56bc-c755-4fd1-bdf8-848250db32a0.json",
+                      "sha256":  "67ee888dd07c34cb008dfec20084aa30972e2dd68d3a1cc24e25a2c2c3ad2f48",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/6af47604-e4b2-4a0e-95e0-e75317e1c851.json",
+                      "sha256":  "eddf887450f207443ebd40f3177d7af000510a9cb85ad1b34bf50ab848adc092",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/6f909537-d321-4876-8f46-c9c8221424af.json",
+                      "sha256":  "6f66993a13fec8f3a9828cd1a4bda6de61fbfb460d5c8784596cd9b7c86ceec6",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/7268d687-a9ee-46f3-9a5f-aa03a64daaf5.json",
+                      "sha256":  "270253497e19777be96d27d109b2ed7d511a8a1410731abdacd8edbf0ef66b6e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/73f64a9a-015c-4ebf-91c5-8b08cc163bcd.json",
+                      "sha256":  "f65ddc2e43a331f1b0c47150c7d30cc79f9d2436b27da4d8e66c03c0d5dd23dd",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/7e13918a-358e-4657-aecc-1f27157a2acf.json",
+                      "sha256":  "0563157a24ec37a0f3486ee9d4124f8eb63ab13fa7224dfcd322f469478d02e8",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/7e22dd42-829d-422d-8ce2-ad8c9ae47488.json",
+                      "sha256":  "c01d015b2e304c661560789778d911a3a17fb6953b4c37b398bc1886e97ab168",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/7f123d37-cd65-4cc9-a241-ee7f2e0bd8fe.json",
+                      "sha256":  "5eb60eb2d7357ce65d38b9ebba399762b6388be9e1e31cfd939c8f61d4f28d0b",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/81864af9-7c46-4599-9c74-abf1fbf373eb.json",
+                      "sha256":  "393e9d5f958f2493ad650d6cd9a91f0c225380ee4e5006a97669a0b65b2349a6",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/84557c17-5805-47c2-9fe4-04fb82d2c395.json",
+                      "sha256":  "73e1775c9cc42c628d8bdbe8b05d724cb2a843d5ed23f1dd83e8d87931608d22",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/85420769-3f1f-483e-b7c4-81b8702ec7b1.json",
+                      "sha256":  "2d47f832a9f675c525b10562b1f22745a0b3d7a8c5bfe5753b0e2116d12e921d",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/85ba9717-4db1-4f8e-97b9-b7cc21a3badd.json",
+                      "sha256":  "c4f531944e0c69d4e17bea011b78fe00192b41fa972b063013818916ea96c744",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/8817e222-e281-4cdf-833e-14851977d7f4.json",
+                      "sha256":  "afb270e8452a15a67ab87faf0594f83bd80695569ed72da8e73dbeefe98d7439",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/895856cb-0c44-48ae-b1d4-b4fc4d7f4542.json",
+                      "sha256":  "5387bf5a1ee2a2f24d8bc6c2cbbc8541d3fdd9baa1b6a7efca062023db1961e0",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/89c61a45-5a3a-422d-8366-774aaf8f5719.json",
+                      "sha256":  "e7deb4bb50a561e81fc7b0f397844055a5abeb845f0ecafd79d44891c85bee1f",
+                      "bytes":  928
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/8a0a2d74-6673-4912-965b-0f95566549c3.json",
+                      "sha256":  "d83c27ed9ee6594d40712c4576381dca05218b266f86f34547827ef46a7f7c21",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/8bb7dc75-8a6e-4828-a6c4-9ba5571da01e.json",
+                      "sha256":  "fed5b1426d47058af4f9e54af8d9f1700ec6e50dc9cb23be873a96dfaa9b5749",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/8c725bd9-223f-4f66-ab28-769e19be167e.json",
+                      "sha256":  "ffd183f97a7e44a67a3b95c32f9fbbbcdedf4c946efdf45d3e00490d2e65662a",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/8f80add2-2f73-4ca9-85c5-d63df4d8dc5f.json",
+                      "sha256":  "53506db5e96da5df7b8a1594c15d67be1d9bb2fe155b580f990da8bdf94c0648",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/91a54376-64ce-41c5-8c2d-8ed82d571722.json",
+                      "sha256":  "f89b27c3b47e214a856d817118a619fd572d5531dc6cc51cbb5b547eb13385f0",
+                      "bytes":  930
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/979600e8-de6d-4e1d-8217-4c2f317e926a.json",
+                      "sha256":  "a17c94d436c82ddad759270bdf9868d9c04b7d5af82d9a8b5c457731a9db7a5e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/987bb04e-e622-4638-8d1d-23b39643ef33.json",
+                      "sha256":  "79845211256a9b5aec1685d9d06d1eb333108d816a11e21efe73a0ff83b499da",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/98eb3f04-a897-4f78-b04c-7cdeebd20747.json",
+                      "sha256":  "574324a5b2928a1013beea5ee714bba1c444cf61579b6e552a2bcde234e356d3",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/9c318dc6-7996-41bf-8ecf-550383acaca6.json",
+                      "sha256":  "1431148d99a0a027cb078cd0f2bb37e3c95b1ad0eae65760c54c623300a08bb5",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/9e94c426-dd22-46cf-a033-87ba911a5474.json",
+                      "sha256":  "712a03f7d38ebd5070aaa295a334b8f5e3eb13408f67870783c7eeba503fbc9c",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/9fe66b14-04a2-44f5-8bed-100cd82c0501.json",
+                      "sha256":  "90ea93d05847bc88843f86bd36566228883f48bab625f2836454d600cf87c48f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/a1753550-34f8-4419-a71e-47fee008c10b.json",
+                      "sha256":  "ce6c725658ba12910ecff2372b6262805cadf3b518de30d96da6eeaea3076f60",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/a199049e-4e5e-4415-8028-cac630328742.json",
+                      "sha256":  "40f24a0b6a7d390147aa85c9cce99a734f388237faa6730622c6405388610e05",
+                      "bytes":  926
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/a369a788-34d6-47f9-8827-79726cbb5573.json",
+                      "sha256":  "22ea371cf0c7cc49736defd8886f59713049484bf0d4a38efdd59756b09fcdb3",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/a3d726db-4710-4987-a44a-445f0e5b931b.json",
+                      "sha256":  "788931552ad0eb505e3f4eb98c24afc3f6aba14b86234fcde669b3fd0f24e213",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/b0d9bff5-73ab-4ace-a07d-09f30c1e58d7.json",
+                      "sha256":  "6e2ec04b5fa52efc7f9cf3781ced818e3f4b2aea3f623da83de49d1712c96a8b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/b40175e0-a4aa-40ca-81e6-020834cf289e.json",
+                      "sha256":  "60e92ba2d453a297a3d8796462a7e9a82bdfe1965c07af4f878070a61b3ec345",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/b6d59b48-0c7b-44f9-a6bf-2f610ded9ff6.json",
+                      "sha256":  "fc13e0195cecf1cb8206ca5b7a4d90035718c1ca053a17b4cf523018c7926a1a",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/bedff492-187f-4d71-973c-ecf8bbc69152.json",
+                      "sha256":  "b6ab9fae30ae924b678f166a29fc9c270c202bc972f77e6b98c80567ed536af2",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/c0ea10c3-94b8-4223-93af-2e687caf92f8.json",
+                      "sha256":  "302e785893cdf7002a301fa1c2bd3f3585b1d2513f5eadc2593b257050592e5f",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/c7d22863-48c9-4cdb-87f3-fc578ebcbc63.json",
+                      "sha256":  "e3edfb28d244e44b1ffc463f17f86655a52873b65798a79523ba0b0f4bb84c4a",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/c87f9e40-f42c-42c9-8ac8-7c8bb38d7818.json",
+                      "sha256":  "6058cd80b3746b1469937dec74c0940c13414fd5386c2d0c20b00bc97e2705e4",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/ca7b94ae-268f-47ee-8f68-e39086f486f0.json",
+                      "sha256":  "60af2a12505c04fc7b865727df9001a7bd04282e37df4d08898a17abef699ee3",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/cae41429-7dbb-42d6-abca-a90cfdc29c6e.json",
+                      "sha256":  "b18314d1dd456d8b059519bfb75ff02e911c88c3dd19e633047201e02f8dae9b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/cbad8510-d851-4f89-91d4-b567da0f135b.json",
+                      "sha256":  "5a63dc177c9dcd4a89b2417a989529603589224746cf771cbaa37d1e1ffa133f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/cc3c7ffe-270e-4520-8d3e-a1ac62dedb1d.json",
+                      "sha256":  "e49a5498077f3968181a016bebbb89309cc9a462d6ae94b56516533a5b1ed98f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/cebec122-d91b-43a0-8ef8-bfe3e4b8fe0e.json",
+                      "sha256":  "dd847831198680681fcd59cbeaaff200a20bbc3ef665f3f6c4100cf7ceef407e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/d0d90200-0234-4140-b7e1-9ac97862d628.json",
+                      "sha256":  "315189a586980fc145036802a95505b52c9e4f43691ae9b703acef9605e0dfbc",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/d1de3078-b4dc-41a9-b85d-191bc8fe2131.json",
+                      "sha256":  "2513db7a2b97b1b03ceaf927aa56eb766613f21be89e8c2cefca95e549c5acc8",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/d295b8b4-5612-4f2b-8ff0-8b72ccf91ee7.json",
+                      "sha256":  "19dc68b3834f6d283982061164588055798e27cabdad9f37d914f072b377af01",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/d3a6c81c-9805-46c3-bf35-fc0d6eb6dbfa.json",
+                      "sha256":  "e57915a63f9b38b2002e6cbf84bf7b277a7ef7de804b4ca3f2796ae8424cbb33",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/d722726d-9c00-4262-93f4-790cacad85a8.json",
+                      "sha256":  "8d53f2f0c410fb76bec2e43febcb378c113e1d277d9a76fd9724d7753474f454",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/d74d534b-62e7-4f6a-8933-9ce3003ecb31.json",
+                      "sha256":  "5262a208daad5eb089c3a799a4803de21309592a950ae4f969487d26da09e0a0",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/d8e63c61-72e6-4e98-b034-7d401b3bf261.json",
+                      "sha256":  "3880748e43b2cfed057717f30527d1a2356f1068287ad35bfa87caf74fb3c582",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/da367ece-7857-46c5-911b-0aae903bba72.json",
+                      "sha256":  "93ffc9d233cb95e7c1afc76cbdf6016125d609753bb1b550ee150199b05e0b44",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/dd4cb6b1-ce6d-476e-a399-ae8180aac6aa.json",
+                      "sha256":  "ea865e1879e5c45c379ded3357b3d882dc8684b612efe4508e502054561c095a",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/df335727-59bf-4a7b-aba2-7d6780c4f690.json",
+                      "sha256":  "b9ce6323c9f19fc9e001691203ae0032da373bae28c24971cb52498b602ada4d",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/e73ac610-d16a-497c-baee-18ddb5ff5dd5.json",
+                      "sha256":  "859b6417379d03bfd09afa2bff41cc3a7745215c19b56c5fbdf6e3e7d89f6645",
+                      "bytes":  930
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/e8b911e6-2b93-4e3b-8c51-4b24dc9c1aa4.json",
+                      "sha256":  "82125cde1f9066c3c329f3a8c7d6d0c4cc444bdde07d855076843a460dc4e095",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/eb6b2dfd-3c7e-4467-b8d2-a3c68571c338.json",
+                      "sha256":  "8c89a2187327ea29ff18aa3bfde1ae34e4d82c533f007d37c07358d1f0bf6057",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/ef46a653-0ee7-4221-b32f-b0b481767876.json",
+                      "sha256":  "d5bcbc1ee541a4f1959a4b0fb6cb5644395f5c153c4ba37b0740616f4823ce53",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/fa347803-47b5-4eb3-8226-7e05180ef0de.json",
+                      "sha256":  "c413b44ba641db2ee53dd352c4a4465407f229668e7de5280d249ff88f19916d",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-02/fb214c9c-8d2d-422b-b05c-468022c00fbd.json",
+                      "sha256":  "950ef30acb97b859b6043bf00e7d22f601b68f6033a529a13641072a1b67d351",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/03af054a-15c0-4199-9d31-e00627b73cb0.json",
+                      "sha256":  "92814f00149207ad6111562f2b6d4f5085bd1028dbf4d5c96a3a7c54e56032bd",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/08edeb57-e142-46e5-b920-8db167eae494.json",
+                      "sha256":  "60fe892fa8b3090b512aa0e1c1e803721e5ddf654c298f77393f34093679fdd2",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/0958c82b-7129-4099-b45c-95464d577c4c.json",
+                      "sha256":  "619b65627f5d32b2f7d430215df7f29b061cb17162edc58bc633de913ad7cf89",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/1192ad07-394d-4631-af21-91fb168ccc41.json",
+                      "sha256":  "dace94d411dab3123f49910df260af877a161132fb0fbc0c0ab9216e74f78f3b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/12e67a5f-5036-47b2-891e-be677f607922.json",
+                      "sha256":  "f1438f3614e8f7697a073d058e1ce33e1e6705db499b97191e18debf97a13487",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/14ab0396-c6d0-4886-bf70-d583cc5eec78.json",
+                      "sha256":  "db8bfbaeb1d15eedd282d5f6ffe84cd8f18645eade3df71dfa02c10b58c64649",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/1a144ddb-cd79-4ab3-8bc5-210b2be716ba.json",
+                      "sha256":  "71c158357885de7398f46f66fe71898516b7db7b5b36bac354e8e2199d6b9006",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/1a85628a-ddef-49ef-a349-167092f688e1.json",
+                      "sha256":  "e72210234abcb05ac78683f171ddfd1312b0e7ba4f2ac9b7eff9deea2b9bd235",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/1a992a62-011a-4461-9294-3458158daf6b.json",
+                      "sha256":  "c8c0625ec7ce64f333a6b2a2d3b8358f1f83ad8a2709ba7736c29efe622cef55",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/1ab26200-05fd-4911-90f6-2065973fcec8.json",
+                      "sha256":  "a48ce89debcb9a90759c61b81739ef308cfbeca7ba082028a86e1e023442bf04",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/1dd0c3e6-f17c-4830-a39d-5886e3e42034.json",
+                      "sha256":  "468edf74f6c18a15950e5da0d6886578e8afc2d1b5d2a9eade427470dff7a5f4",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/1fb2badf-2f44-4756-919c-825381e5d287.json",
+                      "sha256":  "2cbb2de9655759f17b9453ccd0e2190a0490e4e17e9b3d80c2f27e00d6704b4c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/2f5f7be3-0e4d-4736-a2c7-cbe4f5dc3b73.json",
+                      "sha256":  "8bf9ba1fc9fe43a1ab09ed1d42c0223e52925b8323610886dc5d1f11631ef927",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/2ff34ca4-9496-4f9b-b6d4-685df9678024.json",
+                      "sha256":  "58004bd17fb4b41dc37d02b8575fb0bdbfa5caa793d02ce0609677326fc76f2d",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/30934f21-b04f-4026-87b6-7d0053a39be1.json",
+                      "sha256":  "8de4f3480eea12d78771f783e01df46a1ab5c7c9d65d779d028e576b07e4195b",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/3243fb36-972c-422d-bd49-65f669b73375.json",
+                      "sha256":  "7320ce7f3714667e276d60d7aa8b0c234276953346c4d4e1864c0575feb86a56",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/35574349-8519-4a73-86d2-dede237ec759.json",
+                      "sha256":  "158960cf06c638898d52db06afe7c22cff1370c574107e2d61df2461d50b5960",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/375792e7-e27c-48e3-a135-8e1481a4bad6.json",
+                      "sha256":  "8ec583c9449d3057af86e3b5a94e28a7499f8d39596743bbfbd5c849cdd25b6e",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/3909c2ac-a534-4183-b7b5-4fabcc30bed2.json",
+                      "sha256":  "c4e08b66b98a97d7b2482e141c07a115b92abc34885035f458d87134415f91ce",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/3e9282c0-f8f6-4c97-94a5-2c0b6ec63143.json",
+                      "sha256":  "a0a9b5111cd6c6d9181af37fbd0a1d90c05537f651095aea5ace85e65b70b5de",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/3ff55def-b802-4c2b-8630-855af580ce36.json",
+                      "sha256":  "96521fa8cb66d8019cbd09d84ee8daf77487ca196ca2ec75468beb24391c1c07",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/43d5a66d-bc39-4485-bcfd-74376bbc2adc.json",
+                      "sha256":  "f95fee8b1ec6dca5b62d1496fd845ea5b64e64ab942e6768ab5aba9baa488d62",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/49f9f4ca-7d1e-4c9f-97a3-c9bdadc95560.json",
+                      "sha256":  "b0046400cafd27bb1355270e6d0a7290c2a5990b53b2635ff68193a588c75fc4",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/4c1f3361-7540-419e-9c7b-7427f6ef3a16.json",
+                      "sha256":  "0a246aaf0a6c98b96a2dd96d37a80038dd56dc8311b9afc46ee2437836170bae",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/501f8ff2-e6d0-4645-8406-403e605b08be.json",
+                      "sha256":  "6a6cd59b6a2405e0d55bbd85adb47ec26f9dcba3a5689227140afcfc9df74565",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/58d39e1c-cefe-43ed-b645-3a135ab8b3c6.json",
+                      "sha256":  "6cb1cce8240eb64c760ee00d2cc4b8af425c474668ab1e4b0b82df0a505e95ed",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/58e0883d-64fe-4a28-83c5-4c7938ee4af4.json",
+                      "sha256":  "25dc6158a72932f3ba80eac2629cb437d0ce322ad2e537efe03d942fe9861700",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/5982153c-b5a0-4944-915f-e3a21aee1dae.json",
+                      "sha256":  "b856ab89d3e5920f3e301d064d96d94beb63c41c4cad0fcc84887f020f366960",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/5cf81ba1-8bf1-49c4-b9fa-cea144e2fb88.json",
+                      "sha256":  "38031086285a3dd9cf4a0bec99bdf771d16bb7a10c2e650e9610283f070ad06a",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/636f536d-0743-46f0-a5dc-8dd23cd5260e.json",
+                      "sha256":  "0495014be08ddf784b4b0ce614452b7d552b1c8eba1085ee396ccc3549062728",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/660d50d3-23e5-47e9-8ce6-052d690338ef.json",
+                      "sha256":  "e1ed88a70d6efd23629c8851496266dca2dafb590667dd24f86bfebe056954ec",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/68613dd4-330e-48de-b11c-ab44c3f32d8d.json",
+                      "sha256":  "0500aab11e4c4c61b57d7cd9588f96242653653cfb83ca1984a0b359f2df3eae",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/69549b6c-5f34-48d9-a95c-f96ed791d635.json",
+                      "sha256":  "c33d05a76f4211374ea970abf46e3c066509ce5050495f5b8ae64ce940068070",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/6a7e872e-484d-44ac-b11d-34decad425f2.json",
+                      "sha256":  "f7930b0daa73ac88734c79b1ba213637193bb1e73f057a113179e64a3c2ed2e8",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/6d6318d9-16c5-4d48-8817-4d33e0d5e9a8.json",
+                      "sha256":  "30c42a60ccdd1621a91695b061ad4f2d7df1d733f6aa7b29515c443478c0826c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/6e58bf9c-f342-4797-9f79-6e4708dc6fca.json",
+                      "sha256":  "54c4880c45edfffc834ab3898e88ce08611f8d84f3a0105faa2f0009679b451b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/70ce6942-af11-44b6-b3ca-24abbc857e95.json",
+                      "sha256":  "97fa236c70f6e156568932dd44a28c69e64264d92b8cd807e64aaf249a38bdc9",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/71330b7c-81bd-4bae-96d5-4d7db1edcf42.json",
+                      "sha256":  "78fbbeef07f09fc62ff63aacf39bd3197e0bd2b4eb38770b377d4132eb34917f",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/72109ced-a65f-4e8e-af3f-c326af777317.json",
+                      "sha256":  "954830566ffa3f0024f70f7a6d9b7571529f5062ae0641e983e4a4bfdcfe0c8b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/72fa0a33-3f7b-4715-b4df-381c0be6076d.json",
+                      "sha256":  "49627d35289a4dba8e26fb670d321291ab91ca0c3e394fac8a062afe7cde26c1",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/73a64f3f-526a-4db7-b2ef-392d629f0bd6.json",
+                      "sha256":  "c687ab568413cf4ca3cd17d1a5f8fed183a6ba65c7432e6cf240d463468cd607",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/74641fa6-32fc-4411-b297-78631d89e581.json",
+                      "sha256":  "6d51b800fe0141468633a383e500854c9db1fa6ddb68d0a6e483b7be5fe5de9b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/76e66faa-d124-4a7a-abac-de2b64e9ee8c.json",
+                      "sha256":  "00327150c95596d8b8198cf1f41458a44f3498fd1a216af4d88139511e7473a9",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/78564607-0593-4de6-865f-8839620125d9.json",
+                      "sha256":  "940d48c6df7ab0cd1b60731126a1f327a670da2e777c717d14ab021514f3fc75",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/7af693a6-e4b9-46e9-92bf-15525101235b.json",
+                      "sha256":  "b45d5c22a848de91d83dbbaf0383de67e1eb6ba3b34f137b59ebe98cb50eed2c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/7c186665-edd0-4c3b-94ea-246ce98704ec.json",
+                      "sha256":  "670801421516d07453702182846db8d0d8227edc8470030ca3e039e87517f14f",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/80243d93-72d6-4ae6-90d5-eb7e063c8dae.json",
+                      "sha256":  "62cfab2724f81518ff04beff67d3b90091bd3bc552d51f4199f34164cf30b281",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/83a1780f-cdae-44e1-87b3-e7109b45dd0f.json",
+                      "sha256":  "e676ff967daea56f123fde3acc4cab6907f9c8068de8d168d9bcdadc76b62517",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/8f24eae4-1395-412d-8bae-cc2a3110260b.json",
+                      "sha256":  "bbaa1fded589d91ab0001d4131ed56c75d0ed2193864c609a2573cb8c7df4ac6",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/92d31564-7480-490a-95e1-5ac1b07c1f80.json",
+                      "sha256":  "d6487b19f1db5478babb5a7e2daae54e1e9ee9745c7b1e2846409098dc2822a5",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/95867c68-5598-44ff-9f1f-3121c6dc3bd5.json",
+                      "sha256":  "5186325c7fa98f9f9f7789a1d7927e9c440332544c9f8f7a3eb37ddf057782d4",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/9587073e-a669-4644-ab12-ec3013856e89.json",
+                      "sha256":  "99d4406ce81f628ace442f46d7993d37b1f2b364442f594558cd808e5241ccdd",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/96e1e64a-b01b-4363-beb5-f12f3f6c2ed6.json",
+                      "sha256":  "33d081eed0dd5f5a8b1ff642fa7fb3c13136b968881f05b9f7808c7f9f56ddea",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/9b0007fa-5bda-45e6-811f-2777ad7b4e58.json",
+                      "sha256":  "d6746835e250e8ae215433117c0d5988135d28f23a559a099bd9bd8954d76627",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/9ccef42d-0319-4cc4-bd14-cd5ba2a19347.json",
+                      "sha256":  "0f78e1f736454b0a7001ca4cc3e8e230488cc48c9292a1f09c543e1e94609045",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/a422ce91-363c-4415-8146-e83cb8b69c40.json",
+                      "sha256":  "a1880601ba9710f38f9a641a2f926264763b96c5e53edc8f65b5ce8ece5a9422",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/a611a962-5784-4ea3-b5f3-7592e94b519a.json",
+                      "sha256":  "6d77a48cf01b25e715104a455db2ac55d29e1e125408cc33a329b68ba84990d3",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/a83f3297-b8fe-43f2-b045-1d3c0fa9e13d.json",
+                      "sha256":  "9fd77f79373a7be81aef46c32dc4737a7d51c36863f6351668d0bf7073774b9f",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/b5fd279c-e107-4547-b027-6390688f4cc0.json",
+                      "sha256":  "673b904c5c47f57a34c7c2c3f8f4e4990534a6aeb805f5410e1dfeac855649b4",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/b90a3100-235b-42d7-a6e1-5f20b7c67412.json",
+                      "sha256":  "69ecbe0df813f5237b146afa2f74e16574beb84a10637ad7b3321e6ba5a095bb",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/bc9dfa9f-d00e-496a-86f4-c3c7ef48a745.json",
+                      "sha256":  "ef6dccb6ae578d88cd1dfb59c2c55a7deb2f17c78eae48497e6a3c6bc6e96f42",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/bd5eca20-a2e3-4329-9d67-795fa8771710.json",
+                      "sha256":  "f590386dcd9dff4d605973f687ea2f33de6f9b8d4e366b00eaad9e1ccc321966",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/bf08ffbf-5d3f-4fe8-9bce-f77fedea8010.json",
+                      "sha256":  "3bbcf426d2511d413d86d8306aa98beb655dd91dd28428599c6926defb1f3e56",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/c1ae6fa3-c33c-47fb-9799-80c40d989b16.json",
+                      "sha256":  "09cf4c8440adcf4fdfa594550aacd3ceb723348b885fa9f85b3ecedacdbdbc91",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/c94ab46b-6cd2-425d-bb03-fbec9682557d.json",
+                      "sha256":  "27f2e0b3e9bfc5982a101d3999cea8474366756f47fea33722112908e0457e0b",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/cd22cc6a-1e37-47a2-a467-bb1065e0a7b7.json",
+                      "sha256":  "7c47488168d86fd2b282a21019f6b9394a90efde808cbe9e6b08344db6a6224c",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/ce457d50-e4bd-4ac0-93ee-fa2322b04aa4.json",
+                      "sha256":  "9726b39ea7231bc72711f521cba4a6f93d358ddc9f08372dec10a53ff42a63ba",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/ce92f9b7-e442-4ad9-b03b-9cba23f3bab7.json",
+                      "sha256":  "e65bc96b042f97f33521dc73f564d91404e993894a1f3a9e1ab59070e5fe3634",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/d22f5998-7488-47f1-8e78-42ed83628226.json",
+                      "sha256":  "c8ba10a2b6ff5303472eaa099a3141f89d5bc700b9b02ce4976488fdfe01331a",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/d78dc2d5-ad58-4702-affb-b003dc6b3af8.json",
+                      "sha256":  "18fb3f50206a8f3df0b7a01d4886c7d5c9741e0f9ae23cdb94e0c557a02e62b6",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/ddecaacf-2745-4fc8-952b-a318d06f0e5c.json",
+                      "sha256":  "ee7487f5216bf9eb94d30c8b0e19a5962b9c8e940b241139baae15ff3edb32b8",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/e06bf11e-7a1d-44d8-b7b2-b6e3ad8c8d64.json",
+                      "sha256":  "20c9cb04bc077a52b79477ede11de282f4bb42a465697d780a5a4333385524d7",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/e69bd76e-f373-4ba1-b01a-9ff7f8556ec5.json",
+                      "sha256":  "81dbe23fe5ea825a94b2de38a858422a22a2842a84cee96be6f6df2a0783779a",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/e98ab13d-7c3b-4ad0-a961-5ad3152428c9.json",
+                      "sha256":  "5d16d8875213251e25c43ed65b30000b28d86a1076806eb07b5e0e4ddb29bfd4",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/eb0aaf68-4014-4612-bc9f-9f26bde41f76.json",
+                      "sha256":  "2e959c8437c21a236f9e9f5d7818a53c38e72f1539d44364e447798e60cbe1ab",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/f11aa5bb-42b5-4520-8c72-1aefd3f77b2a.json",
+                      "sha256":  "baf77967faf2f184803e9e9757546c7253d2270f9d3eeed7a8ed21664e982b33",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/f3534805-50a2-4d47-93a8-b54eef657f9e.json",
+                      "sha256":  "d05d310f416c8333d0542b38e588934f024c70ae1e783645f0d1a462d9280de8",
+                      "bytes":  925
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/f4c95b5a-8875-4ba3-8b28-95decd7f71ea.json",
+                      "sha256":  "e3bc6732139130d2f72b43b110e3c7df2495bf4b14c73f1444b6eeae854125c5",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/f66c12d8-87bb-40ee-b491-03604dcbae6e.json",
+                      "sha256":  "e6ae01a409d9d4ae1d32fe0d522005de79fd1161640a36b7aaf58e56c3b4c883",
+                      "bytes":  912
+                  },
+                  {
+                      "path":  ".audit/policy-decisions/2026-06-03/fd087203-0ca6-4939-a448-20fd3147ddcc.json",
+                      "sha256":  "eabe7c242cc6126f8eb19681eb05438242ff81670f89b61c60076a84f1d68a04",
+                      "bytes":  915
+                  },
+                  {
+                      "path":  ".audit/PROJECT_COMPLETION_RECORD.json",
+                      "sha256":  "30dde69eef43a8b6771a3c5dad92af8b3e49329cec30318c490abe3df71a60dc",
+                      "bytes":  483
+                  },
+                  {
+                      "path":  "agents/specificationAgent.js",
+                      "sha256":  "0c50593550eca059394b78727fba7d687f64fe2ad3874e0001640e515823d05e",
+                      "bytes":  2947
+                  },
+                  {
+                      "path":  "agents/stageGeneratorAgent.js",
+                      "sha256":  "cf78f641d1b08f13285168d4eee16f89922b754c5de0d01fc52b4df1f856a2be",
+                      "bytes":  1607
+                  },
+                  {
+                      "path":  "agents/taskGraphAgent.js",
+                      "sha256":  "563767746e8b6374098dac1b75d66734bfed6000917d142ff3812b9b0b993c6c",
+                      "bytes":  1862
+                  },
+                  {
+                      "path":  "compile-runner.js",
+                      "sha256":  "3cffbf09828687897707a81935c350a9b25246a13189488151d6e9357ba449ae",
+                      "bytes":  5051
+                  },
+                  {
+                      "path":  "execution-engine.js",
+                      "sha256":  "7a017ce6787e1b780df75cb057129b7a0e1cc53d859f5b25f250bc3da9f69e0f",
+                      "bytes":  1278
+                  },
+                  {
+                      "path":  "index.js",
+                      "sha256":  "dbe458232b05b58d4fefd012a98f286a933f942378f53d10b870eda3018aa420",
+                      "bytes":  1068
+                  },
+                  {
+                      "path":  "lib/cursorSupervisor.js",
+                      "sha256":  "b2ea9e64af33fe96673faea35975c1d7592b2497d3262bd1fd1e5a9e720dff2d",
+                      "bytes":  2237
+                  },
+                  {
+                      "path":  "lib/execution-state.js",
+                      "sha256":  "b7bb2c04c34f79f1980969948ce5af5cf928bff73a4df17e152b1f9b120df7b3",
+                      "bytes":  2321
+                  },
+                  {
+                      "path":  "lib/loadSchema.js",
+                      "sha256":  "c17d211bfe439e47e8c1c532c078bc3f33abd45080e3353cf3a6eba38f06e15b",
+                      "bytes":  377
+                  },
+                  {
+                      "path":  "lib/manifest.js",
+                      "sha256":  "c7f9c15b20f9ccb71aef4c9f04a9d93f56265ca7aede4b11e8852f2b3120735b",
+                      "bytes":  2532
+                  },
+                  {
+                      "path":  "lib/projectRoot.js",
+                      "sha256":  "34d9cfc2bf2a4792dfa183a42f5c11d805b53d7123528f4af1320b4975509224",
+                      "bytes":  169
+                  },
+                  {
+                      "path":  "lib/researchEngine.js",
+                      "sha256":  "e289284763a9614c481ce06578f331656760953d35393d8d951dcb767b5e3285",
+                      "bytes":  475
+                  },
+                  {
+                      "path":  "lib/validate.js",
+                      "sha256":  "14bdfd8a9ceb6e0e31099b9a852172a1114d7475a46955909da3447f53b769d0",
+                      "bytes":  2514
+                  },
+                  {
+                      "path":  "lib/webSearch.js",
+                      "sha256":  "b713502a3629ebbb06fd4fd26517ec12097e68178a8c389720c897822f27f386",
+                      "bytes":  469
+                  },
+                  {
+                      "path":  "orchestrator.js",
+                      "sha256":  "b68e109f2d514d4d6802fd79c21b9fd6fa0d41ab3223ea799802ade311d4cede",
+                      "bytes":  2133
+                  },
+                  {
+                      "path":  "orchestrator/decision-record.js",
+                      "sha256":  "6b3c45d91bfc5cbe14f74705214633f97e5ce581c8bcdec1be0c6f8f37b17432",
+                      "bytes":  434
+                  },
+                  {
+                      "path":  "orchestrator/events.js",
+                      "sha256":  "ad5fe911f02863f44f4f6cb5d97528f17c96cbcdeda0adc72ef5507b81887873",
+                      "bytes":  189
+                  },
+                  {
+                      "path":  "orchestrator/execution-controller.js",
+                      "sha256":  "da7877f5dcc40d8c6a083bc1213c0f284d43bb67b648fa1aec5a681eab36e0fb",
+                      "bytes":  1230
+                  },
+                  {
+                      "path":  "orchestrator/replay-engine.js",
+                      "sha256":  "fbb3d05ef9c8e5ee153dc5617ad902581d7de5f5b16749a68b26378752229093",
+                      "bytes":  4603
+                  },
+                  {
+                      "path":  "orchestrator/run-snapshot.js",
+                      "sha256":  "1930e0e00fbc9a4a9dc489b16ae60d7cc1f1ad7a47ca571a56798db8832d04ea",
+                      "bytes":  2216
+                  },
+                  {
+                      "path":  "orchestrator/states.js",
+                      "sha256":  "b76371823a6a4974992eabbb903e382206732b8cea57f377b49eb7c28162753a",
+                      "bytes":  1052
+                  },
+                  {
+                      "path":  "orchestrator/transition-resolver.js",
+                      "sha256":  "a0d80786b962abce95b06f913e813f827f40a518ddbfe751c252eebca975d859",
+                      "bytes":  2602
+                  },
+                  {
+                      "path":  "package.json",
+                      "sha256":  "4fc7dfec78380ecb943984a734a1e25a72159edc242bf416ce55355d53156ca6",
+                      "bytes":  307
+                  },
+                  {
+                      "path":  "policy/engine/decision-record-builder.js",
+                      "sha256":  "6a04ff57a1ffbdb16e16bdeeb50ea0123a3883b35b8afb3ff14219e55617727e",
+                      "bytes":  2023
+                  },
+                  {
+                      "path":  "policy/engine/decision-record-hasher.js",
+                      "sha256":  "1b67f7985e08abe7faf0563c50e85efa3e6ac6d0a0738395bf48e54fa040fc16",
+                      "bytes":  865
+                  },
+                  {
+                      "path":  "policy/engine/decision-record-writer.js",
+                      "sha256":  "e456e631c09e526d4fa76f9e6e2f593a4b2af728eeb7a34cf6c7c2ba089a0a50",
+                      "bytes":  2014
+                  },
+                  {
+                      "path":  "policy/engine/policy-evaluator.js",
+                      "sha256":  "42e3f892f7ebe0d62106521396562aa425a22ea27dae77a8c601a80aeffdcaf7",
+                      "bytes":  2254
+                  },
+                  {
+                      "path":  "policy/engine/policy-hasher.js",
+                      "sha256":  "5f2a910168a7eed5d0c9c196cd6026c98355f4d72e830daf0d1f7576aff39de9",
+                      "bytes":  636
+                  },
+                  {
+                      "path":  "policy/engine/policy-loader.js",
+                      "sha256":  "f240d8f2e565b4f0da8c00f0c680a8e8650f886f11da1d571097e3d922c63d7b",
+                      "bytes":  1391
+                  },
+                  {
+                      "path":  "policy/engine/predicate-registry.js",
+                      "sha256":  "3c7cb8b77b1fe53b0d93a59fceed3d35f9a3e0bca673203d26eaae12278cda42",
+                      "bytes":  1016
+                  },
+                  {
+                      "path":  "policy/policies/transition-policy.v1.json",
+                      "sha256":  "c6fdb344aabbbd73704bdd553218ec12850a8a23cd1c11206cce3cc612c6cc4d",
+                      "bytes":  548
+                  },
+                  {
+                      "path":  "policy/schemas/policy-decision.schema.json",
+                      "sha256":  "cbc8dd9cbbec8091310e0d9fdf5285ea411735f6a67e91c429282061560121e5",
+                      "bytes":  487
+                  },
+                  {
+                      "path":  "policy/schemas/policy-decision-record.schema.json",
+                      "sha256":  "1e20d2066c71e02d17ad5e4b365a70177619e248aa52cb96542c8c938ea1eadc",
+                      "bytes":  1294
+                  },
+                  {
+                      "path":  "prompts/specificationPrompt.js",
+                      "sha256":  "21b469a0c95a691ed073bb0db71205acf822a1928911502a58765a8c496c11fd",
+                      "bytes":  381
+                  },
+                  {
+                      "path":  "prompts/stageGeneratorPrompt.js",
+                      "sha256":  "02978e32a9db89699b5d5645590c69fd4a84e194f83c85719fef5cda49d025a0",
+                      "bytes":  389
+                  },
+                  {
+                      "path":  "prompts/taskGraphPrompt.js",
+                      "sha256":  "dea6da01f47fb5c2a276f57ba033190b526cc2ff1d35bd6c27b85afda4e0cf5e",
+                      "bytes":  472
+                  },
+                  {
+                      "path":  "schemas/specification-input.schema.json",
+                      "sha256":  "55c8cfa4802f19e661ed5f3dd564ed96ce27d58289ab9b0f9fff680ebf87ecef",
+                      "bytes":  246
+                  },
+                  {
+                      "path":  "schemas/specification-output.schema.json",
+                      "sha256":  "52ece15f92197a7231ff5d4a189bb126637681909a3a522de60b59dc421989df",
+                      "bytes":  854
+                  },
+                  {
+                      "path":  "schemas/stageGenerator-input.schema.json",
+                      "sha256":  "2388036062519503f21645e4f1cb1bceb100d8afea979f9e5d51e39edebc3191",
+                      "bytes":  793
+                  },
+                  {
+                      "path":  "schemas/stageGenerator-output.schema.json",
+                      "sha256":  "df54919c45a2470abd3ed931083e4e257a02fcf873c7f42241c7014d8b31bd75",
+                      "bytes":  822
+                  },
+                  {
+                      "path":  "schemas/taskGraph-input.schema.json",
+                      "sha256":  "52ece15f92197a7231ff5d4a189bb126637681909a3a522de60b59dc421989df",
+                      "bytes":  854
+                  },
+                  {
+                      "path":  "schemas/taskGraph-output.schema.json",
+                      "sha256":  "2388036062519503f21645e4f1cb1bceb100d8afea979f9e5d51e39edebc3191",
+                      "bytes":  793
+                  },
+                  {
+                      "path":  "stage-registry.js",
+                      "sha256":  "7d4e70a21a37234f91c037d17f4475a59fef345e7fd70916b5722512d3c3a992",
+                      "bytes":  1503
+                  },
+                  {
+                      "path":  "stage-runner.js",
+                      "sha256":  "7b453826eaca781b877170074725f5d7ff6c1657bcac1bd359b6c98a3e43f3dc",
+                      "bytes":  1458
+                  },
+                  {
+                      "path":  "tests/stages/s01-project-structure.js",
+                      "sha256":  "2bceda505c4cf7f9a35b05a355f3422eb00f29971fe61b3a4ba5f2eb7c67c21c",
+                      "bytes":  1746
+                  },
+                  {
+                      "path":  "tests/stages/s02-node-entry.js",
+                      "sha256":  "e59a9640d11513dc4df4e5e3b1aea85942c9b75b95836ff28a42ad3ec6b685a4",
+                      "bytes":  382
+                  },
+                  {
+                      "path":  "tests/stages/s03-agents.js",
+                      "sha256":  "3807c599f24099acd129b78823fe3296446d229c16d8a30bb7e567c036cf6ff0",
+                      "bytes":  706
+                  },
+                  {
+                      "path":  "tests/stages/s04-schema-validation.js",
+                      "sha256":  "1253edd5a7d7b20d90cba863826a17bb92c6a007c7302a45f6bea6d4345d295d",
+                      "bytes":  1186
+                  },
+                  {
+                      "path":  "tests/stages/s05-prompt-templates.js",
+                      "sha256":  "d882709b9ba461c48a7efd3c46f0b0ec69f26941daea2da4392ae499fc0fdc8b",
+                      "bytes":  1216
+                  },
+                  {
+                      "path":  "tests/stages/s06-stage-runner.js",
+                      "sha256":  "2f6e3b499e1d61821923e1f7da73a05ca8419b593650765f188167816db2fcb3",
+                      "bytes":  353
+                  },
+                  {
+                      "path":  "tests/stages/s07-binary-output.js",
+                      "sha256":  "a3d074412504cef5ebe5f700a9c7be62365b7ca39a8f671cc246490554fb8f65",
+                      "bytes":  993
+                  },
+                  {
+                      "path":  "tests/stages/s08-package-json.js",
+                      "sha256":  "7ba5ca39df510c23758891dd090d083b56e74c04b645345cab9125ebc0c7865b",
+                      "bytes":  435
+                  },
+                  {
+                      "path":  "tests/stages/s09-dependencies.js",
+                      "sha256":  "aae2158cae3a424a5c287281a2b3c770e55db225f27192215a7149d2df516ba6",
+                      "bytes":  1712
+                  },
+                  {
+                      "path":  "tests/stages/s10-file-completeness.js",
+                      "sha256":  "a21bae44ea28105ebe173428f4ef42204b0f166fc15390e813d7b056f71222cf",
+                      "bytes":  789
+                  },
+                  {
+                      "path":  "tests/stages/s11-spec-conformance.js",
+                      "sha256":  "f4c9366cb2824fefc6112bac0fa56deaef9f57c861f7799f6dd05bb80bf3e019",
+                      "bytes":  551
+                  },
+                  {
+                      "path":  "tests/stages/s12-output-format.js",
+                      "sha256":  "ab06a21cd78daa2d18ff6afa1e16ca4d56527b30291187e4cefaa32e6f6347e8",
+                      "bytes":  319
+                  },
+                  {
+                      "path":  "tests/stages/s13-atomic-steps.js",
+                      "sha256":  "d8264339ea3a4779bb74a967b507a8139743c21a594c25fbed79551cf7a9299a",
+                      "bytes":  1109
+                  },
+                  {
+                      "path":  "tests/stages/s14-cursor-supervisor.js",
+                      "sha256":  "3a9d346e1c3250d9675047726429636054e05135b84f1b710dcaf39fddbee24b",
+                      "bytes":  198
+                  },
+                  {
+                      "path":  "tests/stages/s15-decision-record-hash-stability.js",
+                      "sha256":  "f55de5686f8ebc511992f38236af4da9a28f050d9e0498ecaa6d0b7f7ef09ce5",
+                      "bytes":  1917
+                  },
+                  {
+                      "path":  "tests/stages/s16-transition-resolver-regression.js",
+                      "sha256":  "e2d94e890044910e25e1390f41e2c25f9c8789f287d49b3a4554e32b4682dc60",
+                      "bytes":  2163
+                  }
+              ]
+}

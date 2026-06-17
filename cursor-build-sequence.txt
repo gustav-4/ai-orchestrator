@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "phase": "stages",
+    "hash": "8c67baa729557971d4992cedea8706c5541f04e01e47e4fbb758cdface1f10ba",
+    "previousHash": "256554f92d83a5968b454933c0f05c9a4cd9ae942916a86dfee8b6944cd6260f",
+    "timestamp": "2026-05-26T14:45:17.727Z"
+  },
+  "payload": {
+    "project_scope": "Implementierung des exakt zuvor spezifizierten mehrschichtigen Agenten-Tools als lauffähiges Node.js-Projekt mit vollständiger Projektstruktur, Agent-Dateien, JSON-Schema-Validierung, deterministischen Prompt-Templates, Stage-Test-Runner und package.json.",
+    "stages": [
+      {
+        "stage_id": "S1",
+        "related_task": "T1",
+        "atomic_steps": [
+          "Erzeuge das Projektwurzelverzeichnis gemäß der zuvor spezifizierten Projektstruktur.",
+          "Erzeuge das Verzeichnis /agents im Projektwurzelverzeichnis.",
+          "Erzeuge alle weiteren zuvor spezifizierten Verzeichnisse exakt mit den angegebenen Pfaden.",
+          "Erzeuge jede zuvor spezifizierte Datei als leere Datei am exakt angegebenen Pfad.",
+          "Prüfe, dass keine nicht spezifizierten Verzeichnisse erzeugt wurden.",
+          "Prüfe, dass keine nicht spezifizierten Dateien erzeugt wurden."
+        ],
+        "validation_plan": [
+          "Vergleiche die erzeugte Verzeichnisstruktur mit der zuvor spezifizierten Soll-Struktur.",
+          "Prüfe, dass /agents existiert.",
+          "Prüfe, dass package.json im Projektwurzelverzeichnis existiert.",
+          "Prüfe, dass jede spezifizierte Datei am erwarteten Pfad vorhanden ist.",
+          "Prüfe, dass keine zusätzlichen Dateien oder Ordner außerhalb der Spezifikation vorhanden sind."
+        ]
+      },
+      {
+        "stage_id": "S2",
+        "related_task": "T2",
+        "atomic_steps": [
+          "Lege den Node.js-Projekteinstiegspunkt gemäß der zuvor spezifizierten Datei fest.",
+          "Implementiere im Einstiegspunkt einen minimalen ausführbaren Programmfluss.",
+          "Exportiere nur die zuvor spezifizierten öffentlichen Module oder Funktionen.",
+          "Stelle sicher, dass alle relativen Importe auf vorhandene Projektdateien zeigen.",
+          "Stelle sicher, dass das Projekt ohne Syntaxfehler durch Node.js geladen werden kann."
+        ],
+        "validation_plan": [
+          "Führe den definierten Node.js-Einstiegspunkt mit Node.js aus.",
+          "Prüfe, dass kein Modulauflösungsfehler auftritt.",
+          "Prüfe, dass kein Syntaxfehler auftritt.",
+          "Prüfe, dass der Prozess mit dem erwarteten Exit-Code endet."
+        ]
+      },
+      {
+        "stage_id": "S3",
+        "related_task": "T3",
+        "atomic_steps": [
+          "Ermittle die vollständige Agentenliste aus der zuvor spezifizierten Beschreibung.",
+          "Erzeuge für den ersten spezifizierten Agenten genau eine eigene Datei unter /agents.",
+          "Erzeuge für jeden weiteren spezifizierten Agenten genau eine eigene Datei unter /agents.",
+          "Implementiere in jeder Agent-Datei genau die zuvor spezifizierte Agenten-Schnittstelle.",
+          "Exportiere jeden Agenten aus seiner eigenen Datei.",
+          "Prüfe, dass keine Agent-Datei mehrere Agenten definiert.",
+          "Prüfe, dass kein spezifizierter Agent fehlt."
+        ],
+        "validation_plan": [
+          "Vergleiche die Dateien unter /agents mit der zuvor spezifizierten Agentenliste.",
+          "Prüfe, dass jeder Agent genau einer Datei zugeordnet ist.",
+          "Prüfe, dass jede Agent-Datei einen exportierten Agenten enthält.",
+          "Prüfe, dass keine zusätzliche Agent-Datei ohne spezifizierten Agenten existiert."
+        ]
+      },
+      {
+        "stage_id": "S4",
+        "related_task": "T4",
+        "atomic_steps": [
+          "Definiere für den ersten spezifizierten Agenten das zugehörige JSON-Schema gemäß der vorherigen Spezifikation.",
+          "Definiere für jeden weiteren spezifizierten Agenten das zugehörige JSON-Schema gemäß der vorherigen Spezifikation.",
+          "Implementiere für jeden Agenten eine Validierungsfunktion für Eingabedaten gegen sein JSON-Schema.",
+          "Implementiere für jeden Agenten eine Validierungsfunktion für Ausgabedaten gegen sein JSON-Schema, sofern dies zuvor spezifiziert wurde.",
+          "Stelle sicher, dass jede Validierungsfunktion bei gültigen Daten erfolgreich zurückkehrt.",
+          "Stelle sicher, dass jede Validierungsfunktion bei ungültigen Daten einen eindeutig prüfbaren Fehlerzustand erzeugt.",
+          "Verbinde jede Agent-Ausführung mit der zugehörigen Eingabevalidierung.",
+          "Verbinde jede Agent-Ausführung mit der zugehörigen Ausgabevalidierung, sofern dies zuvor spezifiziert wurde."
+        ],
+        "validation_plan": [
+          "Teste jeden Agenten mit einem gültigen Beispielobjekt gemäß seinem JSON-Schema.",
+          "Teste jeden Agenten mit einem ungültigen Beispielobjekt gemäß seinem JSON-Schema.",
+          "Prüfe, dass gültige Daten akzeptiert werden.",
+          "Prüfe, dass ungültige Daten abgelehnt werden.",
+          "Prüfe, dass jede Agent-Datei eine zugehörige Schema-Validierung verwendet."
+        ]
+      },
+      {
+        "stage_id": "S5",
+        "related_task": "T5",
+        "atomic_steps": [
+          "Ermittle alle zuvor spezifizierten Prompt-Templates.",
+          "Implementiere das erste Prompt-Template als statische String-Generator-Funktion.",
+          "Implementiere jedes weitere Prompt-Template als statische String-Generator-Funktion.",
+          "Stelle sicher, dass jede Prompt-Funktion ausschließlich ihre Eingabeparameter und statische Textbestandteile verwendet.",
+          "Stelle sicher, dass keine Prompt-Funktion Zufallswerte verwendet.",
+          "Stelle sicher, dass keine Prompt-Funktion Zeitwerte verwendet.",
+          "Stelle sicher, dass keine Prompt-Funktion externe Systemzustände ausliest.",
+          "Binde jedes Prompt-Template an den zuvor spezifizierten Agenten oder Verarbeitungsschritt an."
+        ],
+        "validation_plan": [
+          "Rufe jedes Prompt-Template zweimal mit identischen Eingaben auf.",
+          "Prüfe, dass beide Ausgaben bytegleich identisch sind.",
+          "Rufe jedes Prompt-Template mit einer definierten Beispiel-Eingabe auf.",
+          "Vergleiche die Ausgabe mit dem erwarteten statischen Stringformat aus der Spezifikation.",
+          "Prüfe, dass keine Prompt-Funktion nichtdeterministische Quellen verwendet."
+        ]
+      },
+      {
+        "stage_id": "S6",
+        "related_task": "T6",
+        "atomic_steps": [
+          "Erzeuge die zuvor spezifizierte Datei für den Stage-Test-Runner.",
+          "Implementiere eine Stage-Erfassung für alle zuvor spezifizierten Stages.",
+          "Implementiere eine Testausführung für die erste Stage.",
+          "Implementiere eine Testausführung für jede weitere Stage.",
+          "Stelle sicher, dass jede Stage isoliert geprüft werden kann.",
+          "Stelle sicher, dass der Runner alle Stage-Ergebnisse aggregiert.",
+          "Stelle sicher, dass der Runner einen eindeutigen Prozess-Exit-Code für das Gesamtergebnis setzt."
+        ],
+        "validation_plan": [
+          "Starte den Stage-Test-Runner über den zuvor spezifizierten Aufruf.",
+          "Prüfe, dass alle spezifizierten Stages erkannt werden.",
+          "Prüfe, dass jede Stage mindestens einen Test ausführt.",
+          "Prüfe, dass ein absichtlich fehlschlagender Stage-Test als Fehler erfasst wird.",
+          "Prüfe, dass ein vollständig erfolgreicher Testlauf erfolgreich beendet wird."
+        ]
+      },
+      {
+        "stage_id": "S7",
+        "related_task": "T7",
+        "atomic_steps": [
+          "Definiere die erfolgreiche Runner-Ausgabe exakt als PASS.",
+          "Definiere die fehlgeschlagene Runner-Ausgabe exakt als FAIL.",
+          "Implementiere die Ausgabe PASS bei vollständig erfolgreichem Stage-Test-Lauf.",
+          "Implementiere die Ausgabe FAIL bei mindestens einem fehlgeschlagenen Stage-Test.",
+          "Stelle sicher, dass keine zusätzliche Standardausgabe neben PASS oder FAIL erzeugt wird.",
+          "Stelle sicher, dass Fehlerdetails nicht die binäre Standardausgabe verändern."
+        ],
+        "validation_plan": [
+          "Führe den Runner mit ausschließlich erfolgreichen Stage-Tests aus.",
+          "Prüfe, dass die Ausgabe exakt PASS ist.",
+          "Führe den Runner mit mindestens einem fehlschlagenden Stage-Test aus.",
+          "Prüfe, dass die Ausgabe exakt FAIL ist.",
+          "Prüfe, dass die Ausgabe keine zusätzlichen Zeichen außer dem erwarteten Zeilenabschluss enthält."
+        ]
+      },
+      {
+        "stage_id": "S8",
+        "related_task": "T8",
+        "atomic_steps": [
+          "Erzeuge package.json im Projektwurzelverzeichnis.",
+          "Setze den package.json-Namen gemäß der zuvor spezifizierten Projektbeschreibung.",
+          "Setze die package.json-Version gemäß der zuvor spezifizierten Projektbeschreibung oder auf den minimalen initialen Projektwert, falls nur ein lauffähiges Node.js-Projekt gefordert ist.",
+          "Setze den package.json-Typ nur dann, wenn er für die zuvor spezifizierte Modulform erforderlich ist.",
+          "Definiere den Startbefehl für den zuvor spezifizierten Node.js-Einstiegspunkt.",
+          "Definiere den Testbefehl für den Stage-Test-Runner.",
+          "Stelle sicher, dass package.json valides JSON ist."
+        ],
+        "validation_plan": [
+          "Parse package.json als JSON.",
+          "Prüfe, dass package.json im Projektwurzelverzeichnis liegt.",
+          "Prüfe, dass der Startbefehl vorhanden ist.",
+          "Prüfe, dass der Testbefehl vorhanden ist.",
+          "Führe den Startbefehl aus.",
+          "Führe den Testbefehl aus."
+        ]
+      },
+      {
+        "stage_id": "S9",
+        "related_task": "T9",
+        "atomic_steps": [
+          "Ermittle die minimal erforderlichen Laufzeit-Dependencies aus der zuvor spezifizierten Implementierung.",
+          "Trage jede erforderliche Laufzeit-Dependency explizit im dependencies-Feld von package.json ein.",
+          "Entferne jede nicht erforderliche Laufzeit-Dependency aus package.json.",
+          "Ermittle die minimal erforderlichen Entwicklungs-Dependencies aus der zuvor spezifizierten Implementierung.",
+          "Trage jede erforderliche Entwicklungs-Dependency explizit im devDependencies-Feld von package.json ein, sofern Entwicklungs-Dependencies erforderlich sind.",
+          "Entferne jede nicht erforderliche Entwicklungs-Dependency aus package.json.",
+          "Stelle sicher, dass keine implizit benötigte Dependency fehlt."
+        ],
+        "validation_plan": [
+          "Prüfe, dass jede importierte externe Dependency in package.json explizit benannt ist.",
+          "Prüfe, dass keine ungenutzte Dependency in package.json steht.",
+          "Installiere die Dependencies mit dem Node.js-Paketmanager gemäß package.json.",
+          "Führe den Startbefehl nach der Installation aus.",
+          "Führe den Testbefehl nach der Installation aus."
+        ]
+      },
+      {
+        "stage_id": "S10",
+        "related_task": "T10",
+        "atomic_steps": [
+          "Fülle die erste zuvor spezifizierte Datei mit ihrem vollständigen Inhalt.",
+          "Fülle jede weitere zuvor spezifizierte Datei mit ihrem vollständigen Inhalt.",
+          "Stelle sicher, dass keine Datei nur Platzhaltertext enthält.",
+          "Stelle sicher, dass keine Datei unvollständige TODO-Implementierungen enthält.",
+          "Stelle sicher, dass jede Datei syntaktisch gültigen Inhalt für ihren Dateityp enthält.",
+          "Stelle sicher, dass jede Datei alle benötigten Exporte oder Daten enthält."
+        ],
+        "validation_plan": [
+          "Prüfe jede Datei auf leeren Inhalt.",
+          "Prüfe jede Datei auf Platzhaltermarkierungen.",
+          "Prüfe jede JavaScript-Datei durch Laden oder Syntaxprüfung mit Node.js.",
+          "Prüfe jede JSON-Datei durch JSON-Parsing.",
+          "Prüfe, dass alle spezifizierten Exporte importierbar sind."
+        ]
+      },
+      {
+        "stage_id": "S11",
+        "related_task": "T11",
+        "atomic_steps": [
+          "Vergleiche die Agentenliste der Implementierung mit der zuvor spezifizierten Beschreibung.",
+          "Vergleiche die Agenten-Schnittstellen der Implementierung mit der zuvor spezifizierten Beschreibung.",
+          "Vergleiche die JSON-Schemas der Implementierung mit der zuvor spezifizierten Beschreibung.",
+          "Vergleiche die Prompt-Templates der Implementierung mit der zuvor spezifizierten Beschreibung.",
+          "Vergleiche den Stage-Test-Runner der Implementierung mit der zuvor spezifizierten Beschreibung.",
+          "Vergleiche die package.json der Implementierung mit der zuvor spezifizierten Beschreibung.",
+          "Entferne jede Implementierungseinheit, die nicht aus der vorherigen Spezifikation ableitbar ist.",
+          "Ergänze jede fehlende Implementierungseinheit, die in der vorherigen Spezifikation gefordert ist."
+        ],
+        "validation_plan": [
+          "Führe eine Spezifikations-gegen-Code-Prüfung für alle Agenten durch.",
+          "Führe eine Spezifikations-gegen-Code-Prüfung für alle Schemas durch.",
+          "Führe eine Spezifikations-gegen-Code-Prüfung für alle Prompt-Templates durch.",
+          "Führe eine Spezifikations-gegen-Code-Prüfung für alle Runner-Funktionen durch.",
+          "Prüfe, dass keine nicht spezifizierte Technologie eingeführt wurde.",
+          "Prüfe, dass alle spezifizierten Anforderungen vollständig umgesetzt sind."
+        ]
+      },
+      {
+        "stage_id": "S12",
+        "related_task": "T12",
+        "atomic_steps": [
+          "Formatiere die Projektdateien so, dass jeder Dateipfad eindeutig vor dem Dateiinhalt steht.",
+          "Stelle sicher, dass jeder Dateiinhalt vollständig in einem zusammenhängenden Block steht.",
+          "Stelle sicher, dass keine erklärenden Abschnitte zwischen Dateipfad und Dateiinhalt eingefügt werden.",
+          "Stelle sicher, dass keine nicht kopierbaren Platzhalter verwendet werden.",
+          "Stelle sicher, dass die Ausgabe ohne zusätzliche Interpretation in Cursor eingefügt werden kann."
+        ],
+        "validation_plan": [
+          "Prüfe, dass jeder Dateiblock einen eindeutigen Pfad besitzt.",
+          "Prüfe, dass jeder Dateiblock vollständigen Inhalt enthält.",
+          "Prüfe, dass kein Dateiblock ausgelassene Abschnitte enthält.",
+          "Prüfe, dass keine Anweisungen wie 'hier einfügen' oder 'TODO' als Ersatz für Code vorhanden sind.",
+          "Prüfe, dass die Ausgabe direkt als Projektdateien rekonstruierbar ist."
+        ]
+      },
+      {
+        "stage_id": "S13",
+        "related_task": "T13",
+        "atomic_steps": [
+          "Prüfe jeden Implementierungsschritt auf genau eine verändernde Aktion.",
+          "Teile jeden Schritt mit mehreren Dateiänderungen in einzelne Schritte auf.",
+          "Teile jeden Schritt mit mehreren Funktionsänderungen in einzelne Schritte auf.",
+          "Teile jeden Schritt mit gleichzeitiger Implementierung und Validierung in getrennte Schritte auf.",
+          "Stelle sicher, dass jeder Schritt einzeln nachvollziehbar ist.",
+          "Stelle sicher, dass jeder Schritt einzeln testbar ist."
+        ],
+        "validation_plan": [
+          "Prüfe die Schritteliste auf zusammengesetzte Konjunktionen mit mehreren Änderungen.",
+          "Prüfe, dass jeder Schritt genau ein Zielobjekt verändert.",
+          "Prüfe, dass jeder Schritt ein klar beobachtbares Ergebnis hat.",
+          "Prüfe, dass jeder Schritt unabhängig validierbar ist."
+        ]
+      }
+    ]
+  }
+}

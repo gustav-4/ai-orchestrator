@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "scope": { "type": "string" },
+    "functional_requirements": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "non_functional_requirements": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "constraints": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "explicit_unknowns": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "assumptions_detected": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "required": [
+    "scope",
+    "functional_requirements",
+    "non_functional_requirements",
+    "constraints",
+    "explicit_unknowns",
+    "assumptions_detected"
+  ],
+  "additionalProperties": false
+}

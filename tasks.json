@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "phase": "taskGraph",
+    "hash": "13b15efb28c0b650998e9884c49f5e9b5bb12d1bda0147d911a1ace89dc9c53f",
+    "previousHash": "0c5c425e9f433f3f002dd1ddddf684d4f331f026b3eae918ed4f8243cd6d0e35",
+    "timestamp": "2026-06-02T12:21:39.454Z"
+  },
+  "payload": {
+    "project_scope": "Einfache Todo-App mit Login und Aufgabenliste.",
+    "tasks": [
+      {
+        "id": "T1",
+        "description": "Die Anwendung soll eine Login-Funktion bereitstellen.",
+        "depends_on": [],
+        "type": "functional",
+        "validation_required": true
+      },
+      {
+        "id": "T2",
+        "description": "Die Anwendung soll eine Aufgabenliste bereitstellen bzw. anzeigen.",
+        "depends_on": [],
+        "type": "functional",
+        "validation_required": true
+      },
+      {
+        "id": "T3",
+        "description": "Die Anwendung soll einfach gehalten sein.",
+        "depends_on": [],
+        "type": "non_functional",
+        "validation_required": true
+      }
+    ]
+  }
+}

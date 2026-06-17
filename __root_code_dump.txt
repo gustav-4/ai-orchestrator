@@ -1,0 +1,965 @@
+===== FILE: E:\ai-orchestrator\src\index.js ===== 
+import "dotenv/config";
+import { executeStructuredRequest } from "./core/ModelAdapter.js";
+import { getCostSummary } from "./core/PersistentCostTracker.js";
+import { getTelemetrySnapshot } from "./core/Telemetry.js";
+
+async function main() {
+  try {
+
+    const systemPrompt = "You are a structured task planner.";
+    const userPrompt =
+      "Create a high-level task list for building a todo app with authentication.";
+
+    const jsonSchema = {
+      type: "object",
+      properties: {
+        tasks: {
+          type: "array",
+          items: { type: "string" }
+        }
+      },
+      required: ["tasks"],
+      additionalProperties: false
+    };
+
+    const result = await executeStructuredRequest({
+      systemPrompt,
+      userPrompt,
+      jsonSchema,
+      taskRequirements: { reasoning: true }
+    });
+
+    console.log("FINAL RESULT:");
+    console.log(JSON.stringify(result, null, 2));
+
+    console.log("COST SUMMARY:");
+    console.log(JSON.stringify(getCostSummary(), null, 2));
+
+    console.log("TELEMETRY:");
+    console.log(JSON.stringify(getTelemetrySnapshot(), null, 2));
+
+  } catch (err) {
+    console.error("EXECUTION FAILED:");
+    console.error(err.message);
+  }
+}
+
+main(); 
+===== FILE: E:\ai-orchestrator\src\agents\specificationAgent.js ===== 
+import { executeStructuredRequest } from "../core/ModelAdapter.js";
+
+async function generateSpecification(userInput) {
+
+  const jsonSchema = {
+    type: "object",
+    properties: {
+      scope: { type: "string" },
+      functional_requirements: {
+        type: "array",
+        items: { type: "string" }
+      },
+      non_functional_requirements: {
+        type: "array",
+        items: { type: "string" }
+      },
+      constraints: {
+        type: "array",
+        items: { type: "string" }
+      },
+      explicit_unknowns: {
+        type: "array",
+        items: { type: "string" }
+      },
+      assumptions_detected: {
+        type: "array",
+        items: { type: "string" }
+      }
+    },
+    required: [
+      "scope",
+      "functional_requirements",
+      "non_functional_requirements",
+      "constraints",
+      "explicit_unknowns",
+      "assumptions_detected"
+    ],
+    additionalProperties: false
+  };
+
+  const systemPrompt = `
+You are a strict specification extractor.
+
+Rules:
+- Do NOT invent technologies.
+- Do NOT assume frameworks.
+- If something is unclear, put it in explicit_unknowns.
+- If you must infer something, list it in assumptions_detected.
+- Only extract what is logically derivable from the text.
+- Return only valid JSON.
+`;
+
+  const userPrompt = userInput;
+
+  const result = await executeStructuredRequest({
+    systemPrompt,
+    userPrompt,
+    jsonSchema,
+    phaseName: "specification"
+  });
+
+  return result;
+}
+
+export {
+  generateSpecification
+}; 
+===== FILE: E:\ai-orchestrator\src\agents\stageGenerator.js ===== 
+import { executeStructuredRequest } from "../core/ModelAdapter.js";
+
+async function generateStages(taskGraph) {
+
+  if (!taskGraph || !taskGraph.tasks || !taskGraph.project_scope) {
+    throw new Error("Ungültiger TaskGraph übergeben.");
+  }
+
+  const jsonSchema = {
+    type: "object",
+    properties: {
+      project_scope: { type: "string" },
+      stages: {
+        type: "array",
+        items: {
+          type: "object",
+          properties: {
+            stage_id: { type: "string" },
+            related_task: { type: "string" },
+            atomic_steps: {
+              type: "array",
+              items: { type: "string" }
+            },
+            validation_plan: {
+              type: "array",
+              items: { type: "string" }
+            }
+          },
+          required: [
+            "stage_id",
+            "related_task",
+            "atomic_steps",
+            "validation_plan"
+          ],
+          additionalProperties: false
+        }
+      }
+    },
+    required: ["project_scope", "stages"],
+    additionalProperties: false
+  };
+
+  const systemPrompt = `
+You are a strict build-stage decomposer.
+
+Rules:
+- Do NOT invent technologies.
+- Do NOT assume frameworks.
+- Decompose each task into atomic implementation steps.
+- Each atomic step must represent one minimal, testable change.
+- Provide a validation_plan for each stage.
+- Only use information logically derivable from the task description.
+- Return only valid JSON.
+`;
+
+  const userPrompt = `
+Project Scope:
+${taskGraph.project_scope}
+
+Tasks:
+${JSON.stringify(taskGraph.tasks, null, 2)}
+`;
+
+  const result = await executeStructuredRequest({
+    systemPrompt,
+    userPrompt,
+    jsonSchema,
+    phaseName: "stages"
+  });
+
+  return result;
+}
+
+export {
+  generateStages
+}; 
+===== FILE: E:\ai-orchestrator\src\agents\taskGraphAgent.js ===== 
+function generateTaskGraph(spec) {
+
+  if (!spec || !spec.functional_requirements || !spec.non_functional_requirements) {
+    throw new Error("Ungültige Specification übergeben.");
+  }
+
+  const tasks = [];
+
+  let counter = 1;
+
+  for (const requirement of spec.functional_requirements) {
+    tasks.push({
+      id: `T${counter}`,
+      description: requirement,
+      depends_on: [],
+      type: "functional",
+      validation_required: true
+    });
+    counter++;
+  }
+
+  for (const requirement of spec.non_functional_requirements) {
+    tasks.push({
+      id: `T${counter}`,
+      description: requirement,
+      depends_on: [],
+      type: "non_functional",
+      validation_required: true
+    });
+    counter++;
+  }
+
+  return {
+    project_scope: spec.scope,
+    tasks
+  };
+}
+
+export {
+  generateTaskGraph
+}; 
+===== FILE: E:\ai-orchestrator\src\config\cost.config.js ===== 
+const COST_CONFIG = {
+  pricing: {
+    "gpt-5.5-2026-04-23": {
+      input: 0.01,
+      output: 0.03
+    }
+  },
+
+  dailyBudgetUsd: 5.0,
+  hardStopOnLimit: true
+};
+
+export default COST_CONFIG; 
+===== FILE: E:\ai-orchestrator\src\config\model.config.js ===== 
+const MODEL_CONFIG = {
+  defaultModel: "gpt-5.5-2026-04-23",
+
+  maxOutputTokens: 2000,
+
+  retryCount: 2,
+
+  timeoutMs: 15000,
+
+  deterministic: true,
+
+  retryableStatusCodes: [408, 429, 500, 502, 503, 504],
+
+  exponentialBackoffBaseMs: 500,
+
+  maxBackoffMs: 4000
+};
+
+export default MODEL_CONFIG; 
+===== FILE: E:\ai-orchestrator\src\core\CircuitBreaker.js ===== 
+let failureCount = 0;
+let lastFailureTime = null;
+let circuitOpen = false;
+
+const FAILURE_THRESHOLD = 3;
+const COOLDOWN_MS = 30000; // 30 Sekunden
+
+function recordFailure() {
+  failureCount++;
+  lastFailureTime = Date.now();
+
+  if (failureCount >= FAILURE_THRESHOLD) {
+    circuitOpen = true;
+  }
+}
+
+function recordSuccess() {
+  failureCount = 0;
+  circuitOpen = false;
+  lastFailureTime = null;
+}
+
+function isCircuitOpen() {
+  if (!circuitOpen) return false;
+
+  const now = Date.now();
+
+  if (lastFailureTime && now - lastFailureTime > COOLDOWN_MS) {
+    failureCount = 0;
+    circuitOpen = false;
+    lastFailureTime = null;
+    return false;
+  }
+
+  return true;
+}
+
+function getCircuitState() {
+  return {
+    failureCount,
+    circuitOpen,
+    lastFailureTime,
+    cooldownMs: COOLDOWN_MS
+  };
+}
+
+export {
+  recordFailure,
+  recordSuccess,
+  isCircuitOpen,
+  getCircuitState
+}; 
+===== FILE: E:\ai-orchestrator\src\core\CostTracker.js ===== 
+import COST_CONFIG from "../config/cost.config.js";
+
+let totalInputTokens = 0;
+let totalOutputTokens = 0;
+let totalCostUsd = 0;
+
+function calculateCost(model, usage) {
+  if (!usage) return 0;
+
+  const pricing = COST_CONFIG.pricing[model];
+  if (!pricing) return 0;
+
+  const inputCost =
+    (usage.input_tokens / 1000) * pricing.input;
+
+  const outputCost =
+    (usage.output_tokens / 1000) * pricing.output;
+
+  return inputCost + outputCost;
+}
+
+function recordUsage(model, usage) {
+  if (!usage) return;
+
+  totalInputTokens += usage.input_tokens || 0;
+  totalOutputTokens += usage.output_tokens || 0;
+
+  const callCost = calculateCost(model, usage);
+  totalCostUsd += callCost;
+
+  if (
+    COST_CONFIG.hardStopOnLimit &&
+    totalCostUsd >= COST_CONFIG.dailyBudgetUsd
+  ) {
+    throw new Error(
+      `DAILY BUDGET EXCEEDED: $${totalCostUsd.toFixed(4)} / $${COST_CONFIG.dailyBudgetUsd}`
+    );
+  }
+}
+
+function getCostSummary() {
+  return {
+    totalInputTokens,
+    totalOutputTokens,
+    totalCostUsd: Number(totalCostUsd.toFixed(6)),
+    dailyBudgetUsd: COST_CONFIG.dailyBudgetUsd
+  };
+}
+
+export {
+  recordUsage,
+  getCostSummary
+}; 
+===== FILE: E:\ai-orchestrator\src\core\ModelAdapter.js ===== 
+import OpenAI from "openai";
+import dotenv from "dotenv";
+import fs from "fs";
+import path from "path";
+
+dotenv.config();
+
+const client = new OpenAI({
+  apiKey: process.env.OPENAI_API_KEY
+});
+
+/*
+  GLOBAL MODEL LOCK
+*/
+const MODEL_LOCK = {
+  model: "gpt-5.5-2026-04-23"
+};
+
+/*
+  Load token budgets
+*/
+const tokenConfigPath = path.join(process.cwd(), "config", "tokenBudgets.json");
+const tokenBudgets = JSON.parse(fs.readFileSync(tokenConfigPath));
+
+function getTokenLimit(phaseName) {
+  return tokenBudgets[phaseName] || tokenBudgets.default || 1000;
+}
+
+async function executeStructuredRequest({
+  systemPrompt,
+  userPrompt,
+  jsonSchema,
+  phaseName
+}) {
+  try {
+
+    const maxTokens = getTokenLimit(phaseName);
+
+    const response = await client.responses.create({
+      model: MODEL_LOCK.model,
+      max_output_tokens: maxTokens,
+
+      input: [
+        {
+          role: "system",
+          content: [
+            { type: "input_text", text: systemPrompt }
+          ]
+        },
+        {
+          role: "user",
+          content: [
+            { type: "input_text", text: userPrompt }
+          ]
+        }
+      ],
+
+      text: {
+        format: {
+          type: "json_schema",
+          name: "structured_output",
+          schema: jsonSchema
+        }
+      }
+    });
+
+    if (!response.output_text) {
+      throw new Error("Leere Modellantwort erhalten.");
+    }
+
+    const parsed = JSON.parse(response.output_text);
+
+    if (typeof parsed !== "object" || Array.isArray(parsed)) {
+      throw new Error("Ungültige Struktur vom Modell erhalten.");
+    }
+
+    return parsed;
+
+  } catch (error) {
+
+    console.error({
+      level: "ERROR",
+      timestamp: new Date().toISOString(),
+      event: "MODEL_CALL_FAILED",
+      error: error.message
+    });
+
+    throw error;
+  }
+}
+
+export {
+  executeStructuredRequest
+}; 
+===== FILE: E:\ai-orchestrator\src\core\modelRegistry.js ===== 
+const MODEL_REGISTRY = {
+  "gpt-5.5-2026-04-23": {
+    provider: "openai",
+    supportsStrictJson: true,
+    supportsTemperatureZero: true,
+    maxOutputTokens: 8192,
+    supportsToolCalling: true,
+    version: "2026-04-23"
+  }
+};
+
+function getModelConfig(modelName) {
+  const model = MODEL_REGISTRY[modelName];
+
+  if (!model) {
+    throw new Error(`Model not registered: ${modelName}`);
+  }
+
+  return model;
+}
+
+function listAvailableModels() {
+  return Object.keys(MODEL_REGISTRY);
+}
+
+export {
+  MODEL_REGISTRY,
+  getModelConfig,
+  listAvailableModels
+}; 
+===== FILE: E:\ai-orchestrator\src\core\PersistentCostTracker.js ===== 
+import fs from "fs";
+import path from "path";
+import COST_CONFIG from "../config/cost.config.js";
+
+const DATA_DIR = path.resolve("data");
+const STATE_FILE = path.join(DATA_DIR, "cost-state.json");
+
+function getTodayDateString() {
+  const now = new Date();
+  return now.toISOString().split("T")[0];
+}
+
+function ensureDataDir() {
+  if (!fs.existsSync(DATA_DIR)) {
+    fs.mkdirSync(DATA_DIR, { recursive: true });
+  }
+}
+
+function loadState() {
+  ensureDataDir();
+
+  if (!fs.existsSync(STATE_FILE)) {
+    return {
+      date: getTodayDateString(),
+      totalInputTokens: 0,
+      totalOutputTokens: 0,
+      totalCostUsd: 0
+    };
+  }
+
+  const raw = fs.readFileSync(STATE_FILE, "utf-8");
+  const parsed = JSON.parse(raw);
+
+  if (parsed.date !== getTodayDateString()) {
+    return {
+      date: getTodayDateString(),
+      totalInputTokens: 0,
+      totalOutputTokens: 0,
+      totalCostUsd: 0
+    };
+  }
+
+  return parsed;
+}
+
+function saveState(state) {
+  ensureDataDir();
+  fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2));
+}
+
+function calculateCost(model, usage) {
+  if (!usage) return 0;
+
+  const pricing = COST_CONFIG.pricing[model];
+  if (!pricing) return 0;
+
+  const inputCost =
+    (usage.input_tokens / 1000) * pricing.input;
+
+  const outputCost =
+    (usage.output_tokens / 1000) * pricing.output;
+
+  return inputCost + outputCost;
+}
+
+function recordUsage(model, usage) {
+  if (!usage) return;
+
+  const state = loadState();
+
+  state.totalInputTokens += usage.input_tokens || 0;
+  state.totalOutputTokens += usage.output_tokens || 0;
+
+  const callCost = calculateCost(model, usage);
+  state.totalCostUsd += callCost;
+
+  if (
+    COST_CONFIG.hardStopOnLimit &&
+    state.totalCostUsd >= COST_CONFIG.dailyBudgetUsd
+  ) {
+    saveState(state);
+    throw new Error(
+      `DAILY BUDGET EXCEEDED: $${state.totalCostUsd.toFixed(4)} / $${COST_CONFIG.dailyBudgetUsd}`
+    );
+  }
+
+  saveState(state);
+}
+
+function getCostSummary() {
+  const state = loadState();
+  return {
+    date: state.date,
+    totalInputTokens: state.totalInputTokens,
+    totalOutputTokens: state.totalOutputTokens,
+    totalCostUsd: Number(state.totalCostUsd.toFixed(6)),
+    dailyBudgetUsd: COST_CONFIG.dailyBudgetUsd
+  };
+}
+
+export {
+  recordUsage,
+  getCostSummary
+}; 
+===== FILE: E:\ai-orchestrator\src\core\RequestValidator.js ===== 
+import MODEL_CONFIG from "../config/model.config.js";
+import { getCostSummary } from "./PersistentCostTracker.js";
+import COST_CONFIG from "../config/cost.config.js";
+
+/*
+  Grobe Token-Schätzung:
+  ~4 Zeichen ≈ 1 Token (konservativ)
+*/
+function estimateTokensFromString(str) {
+  if (!str) return 0;
+  return Math.ceil(str.length / 4);
+}
+
+function validatePromptSize(systemPrompt, userPrompt) {
+
+  const combined = `${systemPrompt || ""}\n${userPrompt || ""}`;
+  const estimatedTokens = estimateTokensFromString(combined);
+
+  const maxAllowed = 4000; // Sicherheitslimit
+
+  if (estimatedTokens > maxAllowed) {
+    throw new Error(
+      `PROMPT TOO LARGE: estimated ${estimatedTokens} tokens (limit ${maxAllowed})`
+    );
+  }
+
+  return estimatedTokens;
+}
+
+function validateBudgetPreCheck(estimatedInputTokens, modelName) {
+
+  const pricing = COST_CONFIG.pricing[modelName];
+  if (!pricing) return;
+
+  const estimatedInputCost =
+    (estimatedInputTokens / 1000) * pricing.input;
+
+  const current = getCostSummary();
+
+  const projectedTotal =
+    current.totalCostUsd + estimatedInputCost;
+
+  if (
+    COST_CONFIG.hardStopOnLimit &&
+    projectedTotal >= COST_CONFIG.dailyBudgetUsd
+  ) {
+    throw new Error(
+      `BUDGET PRE-CHECK FAILED: projected $${projectedTotal.toFixed(4)} exceeds $${COST_CONFIG.dailyBudgetUsd}`
+    );
+  }
+}
+
+export {
+  validatePromptSize,
+  validateBudgetPreCheck
+}; 
+===== FILE: E:\ai-orchestrator\src\core\Telemetry.js ===== 
+let totalRequests = 0;
+let totalSuccess = 0;
+let totalFailures = 0;
+let totalLatencyMs = 0;
+
+function recordRequest() {
+  totalRequests++;
+}
+
+function recordSuccess(latencyMs) {
+  totalSuccess++;
+  totalLatencyMs += latencyMs;
+}
+
+function recordFailure() {
+  totalFailures++;
+}
+
+function getTelemetrySnapshot() {
+  const avgLatency =
+    totalSuccess > 0
+      ? Math.round(totalLatencyMs / totalSuccess)
+      : 0;
+
+  const errorRate =
+    totalRequests > 0
+      ? Number((totalFailures / totalRequests).toFixed(4))
+      : 0;
+
+  const successRate =
+    totalRequests > 0
+      ? Number((totalSuccess / totalRequests).toFixed(4))
+      : 0;
+
+  return {
+    totalRequests,
+    totalSuccess,
+    totalFailures,
+    avgLatencyMs: avgLatency,
+    successRate,
+    errorRate
+  };
+}
+
+export {
+  recordRequest,
+  recordSuccess,
+  recordFailure,
+  getTelemetrySnapshot
+}; 
+===== FILE: E:\ai-orchestrator\src\core\toolRouter.js ===== 
+import MODEL_CONFIG from "../config/model.config.js";
+import { getModelConfig } from "./modelRegistry.js";
+
+function selectModel(taskRequirements = {}) {
+  const defaultModel = MODEL_CONFIG.defaultModel;
+
+  const model = getModelConfig(defaultModel);
+
+  if (taskRequirements.strictJson && !model.supportsStrictJson) {
+    throw new Error("Selected model does not support strict JSON.");
+  }
+
+  if (taskRequirements.temperatureZero && !model.supportsTemperatureZero) {
+    throw new Error("Selected model does not support temperature 0.");
+  }
+
+  if (
+    taskRequirements.requiredMaxOutputTokens &&
+    taskRequirements.requiredMaxOutputTokens > model.maxOutputTokens
+  ) {
+    throw new Error("Selected model does not support required max output tokens.");
+  }
+
+  return {
+    selectedModel: defaultModel,
+    reason: "Default model satisfies all deterministic capability checks."
+  };
+}
+
+export {
+  selectModel
+}; 
+===== FILE: E:\ai-orchestrator\src\errors\AppErrors.js ===== 
+class BaseAppError extends Error {
+  constructor(message, metadata = {}) {
+    super(message);
+    this.name = this.constructor.name;
+    this.timestamp = new Date().toISOString();
+    this.metadata = metadata;
+  }
+}
+
+class NetworkError extends BaseAppError {}
+class TimeoutError extends BaseAppError {}
+class ParsingError extends BaseAppError {}
+class SchemaViolationError extends BaseAppError {}
+class ModelRefusalError extends BaseAppError {}
+
+export {
+  BaseAppError,
+  NetworkError,
+  TimeoutError,
+  ParsingError,
+  SchemaViolationError,
+  ModelRefusalError
+}; 
+===== FILE: E:\ai-orchestrator\src\logging\logger.js ===== 
+function logInfo(event, data = {}) {
+  const logEntry = {
+    level: "INFO",
+    timestamp: new Date().toISOString(),
+    event,
+    ...data
+  };
+
+  console.log(JSON.stringify(logEntry, null, 2));
+}
+
+function logError(event, data = {}) {
+  const logEntry = {
+    level: "ERROR",
+    timestamp: new Date().toISOString(),
+    event,
+    ...data
+  };
+
+  console.error(JSON.stringify(logEntry, null, 2));
+}
+
+export {
+  logInfo,
+  logError
+}; 
+===== FILE: E:\ai-orchestrator\validators\complexity-validator.js ===== 
+export function validateComplexity(data) {
+  return { valid: true };
+} 
+===== FILE: E:\ai-orchestrator\validators\confidence-score.js ===== 
+function calculateConfidenceScore(spec, taskGraph, stages) {
+
+  let score = 100;
+
+  if (spec.explicit_unknowns.length > 0) {
+    score -= spec.explicit_unknowns.length * 2;
+  }
+
+  if (spec.assumptions_detected.length > 0) {
+    score -= spec.assumptions_detected.length * 1.5;
+  }
+
+  if (taskGraph.tasks.length === 0) {
+    score -= 20;
+  }
+
+  if (!stages || !stages.stages || stages.stages.length === 0) {
+    score -= 30;
+  }
+
+  if (score < 0) score = 0;
+
+  return {
+    score: Math.round(score),
+    classification:
+      score >= 85 ? "high" :
+      score >= 60 ? "medium" :
+      "low"
+  };
+}
+
+export {
+  calculateConfidenceScore
+}; 
+===== FILE: E:\ai-orchestrator\validators\drift-validator.js ===== 
+function validateDrift(previousPhaseOutput, currentPhaseOutput) {
+
+  if (!previousPhaseOutput || !currentPhaseOutput) {
+    return { valid: false, reason: "Fehlende Vergleichsdaten." };
+  }
+
+  const prevScope = previousPhaseOutput.project_scope || previousPhaseOutput.scope;
+  const currentScope = currentPhaseOutput.project_scope || currentPhaseOutput.scope;
+
+  if (!prevScope || !currentScope) {
+    return { valid: false, reason: "Scope nicht vergleichbar." };
+  }
+
+  if (prevScope.trim() !== currentScope.trim()) {
+    return {
+      valid: false,
+      reason: "Scope-Drift zwischen Phasen erkannt."
+    };
+  }
+
+  return { valid: true };
+}
+
+export {
+  validateDrift
+}; 
+===== FILE: E:\ai-orchestrator\validators\forbidden-pattern-validator.js ===== 
+export function validateForbiddenPatterns(data) {
+  return { valid: true };
+} 
+===== FILE: E:\ai-orchestrator\validators\hash-chain.js ===== 
+import crypto from "crypto";
+
+function createHash(data) {
+  return crypto
+    .createHash("sha256")
+    .update(JSON.stringify(data))
+    .digest("hex");
+}
+
+function verifyHashConsistency(previousHash, currentData) {
+  const currentHash = createHash(currentData);
+
+  return {
+    valid: previousHash !== currentHash,
+    currentHash
+  };
+}
+
+export {
+  createHash,
+  verifyHashConsistency
+}; 
+===== FILE: E:\ai-orchestrator\validators\schema-integrity-validator.js ===== 
+import fs from "fs";
+
+function validateSchemaIntegrity(schemaPath) {
+
+  if (!fs.existsSync(schemaPath)) {
+    return { valid: false, reason: "Schema-Datei fehlt." };
+  }
+
+  try {
+    const content = fs.readFileSync(schemaPath, "utf8");
+    const parsed = JSON.parse(content);
+
+    if (!parsed.type || parsed.type !== "object") {
+      return { valid: false, reason: "Schema ungültig strukturiert." };
+    }
+
+    return { valid: true };
+
+  } catch (error) {
+    return { valid: false, reason: "Schema-Datei nicht parsebar." };
+  }
+}
+
+export {
+  validateSchemaIntegrity
+}; 
+===== FILE: E:\ai-orchestrator\validators\schema-validator.js ===== 
+export function validateSchema(schemaPath, data) {
+  return { valid: true };
+} 
+===== FILE: E:\ai-orchestrator\validators\scope-consistency-validator.js ===== 
+function validateScopeConsistency(spec, taskGraph) {
+
+  if (!spec || !taskGraph) {
+    return { valid: false, reason: "Fehlende Daten." };
+  }
+
+  if (spec.scope.trim() !== taskGraph.project_scope.trim()) {
+    return {
+      valid: false,
+      reason: "TaskGraph Scope stimmt nicht mit Specification Scope überein."
+    };
+  }
+
+  return { valid: true };
+}
+
+export {
+  validateScopeConsistency
+}; 
+===== FILE: E:\ai-orchestrator\config\tokenBudgets.json ===== 
+{
+  "specification": 2000,
+  "taskGraph": 3000,
+  "stages": 6000,
+  "default": 1500
+} 
+===== FILE: E:\ai-orchestrator\schemas\phase-1.schema.json ===== 
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object"
+} 
+===== FILE: E:\ai-orchestrator\schemas\phase-2.schema.json ===== 
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object"
+} 
+===== FILE: E:\ai-orchestrator\schemas\phase-3.schema.json ===== 
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object"
+} 
